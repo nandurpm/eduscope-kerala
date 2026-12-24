@@ -1,11 +1,19 @@
-import unittest
+import unittest, json
+from pathlib import Path
 from datetime import datetime, timezone
-from sync_videos import match,reconcile,parse_feed,CHANNEL
+from sync_videos import match,reconcile,parse_feed,CHANNEL,slot
 NOW=datetime(2027,1,1,tzinfo=timezone.utc)
 REG=[{'id':'ES27-001','date':'2026-12-24','time':'17:00','title':'സമാന്തരശ്രേണികൾ','englishTitle':'Arithmetic Sequences'},{'id':'ES27-002','date':'2026-12-24','time':'20:00','title':'ഡിസൈൻ ഫാക്ടറി','englishTitle':'Design Factory'},{'id':'ES27-P001','date':'2027-02-01','time':'17:00','title':'Paper','englishTitle':''}]
 BASE={'channelId':CHANNEL,'episodes':{}}
 def rec(title='Arithmetic Sequences | SSLC',desc='',id='abcdefghijk'):return {'title':title,'description':desc,'videoId':id,'publishedAt':'2026-12-24T12:00:00Z'}
 class Tests(unittest.TestCase):
+ def test_all_master_slots(self):
+  rows=json.loads((Path(__file__).resolve().parent/'episodes.json').read_text())
+  self.assertEqual(len(rows),153);self.assertEqual(len({r['id'] for r in rows}),153)
+  for r in rows:
+   slot(r)
+   weekday=datetime.fromisoformat(r['date']).weekday()
+   self.assertIn(r['time'], ('09:00','20:00') if weekday==6 else ('17:00','20:00'))
  def test_exact_id(self):self.assertEqual(match(rec('ES27-001 | hello'),REG,NOW),'ES27-001')
  def test_description_marker(self):self.assertEqual(match(rec('unknown','Episode ID: ES27-002'),REG,NOW),'ES27-002')
  def test_title(self):self.assertEqual(match(rec(),REG,NOW),'ES27-001')

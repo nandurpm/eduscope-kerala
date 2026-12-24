@@ -960,6 +960,57 @@ License-Reference: /usr/share/common-licenses/GPL-3
 html,body{width:100%;min-height:100%;margin:0} .header-inner,.nav-inner,.page-grid,.site-footer,.v2-global-inner,.v2-global-results{width:100%;max-width:none;box-sizing:border-box} .page-grid{min-height:calc(100dvh - 180px)}
 .video-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1rem}.video-tile{padding:1rem;border:1px solid var(--outline-variant);border-radius:14px;background:#fff;min-width:0}.video-tile .btn{margin:.25rem .25rem .25rem 0}.edu-video-frame{width:100%;aspect-ratio:16/9;display:block;border:0;border-radius:10px;background:#09172c}.edu-video-frame.is-short{max-width:420px;aspect-ratio:9/16;margin:auto}.edu-video-status{font-size:.9rem;color:#425b70;line-height:1.6}.edu-video-slot{margin-top:.8rem}.edu-player-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem}
 @media(min-width:1600px){.page-grid{padding:1.5rem 2rem}.header-inner,.nav-inner{padding-inline:1.4rem}} @media(max-width:640px){.page-grid{min-height:calc(100dvh - 160px)}.video-grid{grid-template-columns:1fr}.edu-video-frame{min-height:180px}}
+:root{--primary:#007466;--page-wash:#f6f9fa}
+body,.v2-global{background:var(--page-wash)}
+.page-grid,.view-panel.active{align-content:start;gap:1rem}
+.nav-bar{position:sticky;top:0;z-index:10;box-shadow:0 3px 12px #163f4809}
+.v2-global{border:0;padding:1rem var(--space-lg) 0}
+.v2-global-inner input{background:white;border-radius:12px}
+.study-hero{position:relative;isolation:isolate;overflow:hidden;border-radius:20px;background:linear-gradient(105deg,#e6f8f4,#f0fcf8 54%,#d9f6ef);padding:clamp(1.25rem,2.3vw,2.6rem);border:1px solid #cbeae2}
+.study-hero>div{max-width:66%}
+.study-art{position:absolute;width:34%;max-height:100%;bottom:0;right:0;z-index:-1}
+.study-year{color:#00685c;letter-spacing:.06em;font-size:.87rem}
+.study-hero h2{margin:.45rem 0;font-size:clamp(1.6rem,2.65vw,3rem);line-height:1.45;color:#112d43}
+.study-hero p{margin:0;color:#344f60;line-height:1.8}
+.study-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.1rem}
+.study-actions .btn{min-height:46px;border-radius:10px}
+.study-actions .btn-secondary{background:white;color:var(--primary);border:1px solid}
+#view-home>.card-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+#view-home>.card-grid>.status-card{background:white;border:1px solid #dae6e8;border-top:3px solid var(--accent,#008579);border-radius:14px;box-shadow:0 4px 12px #193b4b08}
+#view-home>.card-grid>:first-child{--accent:#2773ab}
+#view-home>.card-grid>:nth-child(2){--accent:#e9a022}
+#view-home>.card-grid>:last-child{--accent:#7667c7}
+.v2-promo{background:white;padding:.8rem 1.15rem;flex-wrap:wrap}
+#chapter-detail-container,#paper-details-panel,.view-panel{scroll-margin-top:5rem}
+:focus-visible{outline:3px solid #2865bc;outline-offset:3px}
+@media(max-width:1080px){#view-home>.card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){
+ .study-hero>div{max-width:none}
+ .study-art{width:88px;top:0;bottom:auto;transform:translateY(-4px)}
+ .study-hero h2{margin-top:1rem}
+ .v2-global{padding:.65rem 1rem 0}
+ .level-switcher{flex-wrap:nowrap;overflow-x:auto;padding-bottom:.25rem}
+ .level-pill{flex:none;white-space:nowrap;min-height:36px}
+ .study-actions .btn{padding-inline:.7rem;font-size:.87rem}
+ .input-control,.select-control{font-size:1rem}
+}
+@media(max-width:540px){#view-home>.card-grid{grid-template-columns:1fr;gap:.6rem}.study-art{width:70px}}
+@media(max-width:360px){.study-art{display:none}}
+@media(prefers-reduced-motion:no-preference){
+ .study-atom{transform-origin:227px 64px;animation:atom-turn 4s ease-in-out}
+ .study-art{animation:fadeSlide .6s ease-out}
+ #view-home>.card-grid>.status-card,.nav-tabs.open,#quiz-explanation-box,.v2-global-results,.quiz-option{animation:fadeSlide .3s ease-out backwards}
+ #view-home>.card-grid>:nth-child(2){animation-delay:60ms}
+ #view-home>.card-grid>:nth-child(3){animation-delay:120ms}
+ #view-home>.card-grid>:nth-child(4){animation-delay:180ms}
+ .flashcard.flipped{animation:card-turn .32s ease-out}
+ .flashcard:not(.flipped){animation:card-return .32s ease-out}
+ .btn,.chapter-tab,.quiz-option{transition:transform .18s,background-color .18s,box-shadow .18s}
+ @media(hover:hover){.btn:hover,.chapter-tab:hover,.quiz-option:enabled:hover{transform:translateY(-2px);box-shadow:0 5px 12px #173e4e18}}
+}
+@keyframes atom-turn{from{transform:rotate(-180deg)}}
+@keyframes card-turn{from{transform:perspective(750px) rotateY(75deg);opacity:.25}}
+@keyframes card-return{from{transform:perspective(750px) rotateY(-75deg);opacity:.25}}
 </style></head>
 <body>
 <div class="app-shell">
@@ -986,7 +1037,7 @@ html,body{width:100%;min-height:100%;margin:0} .header-inner,.nav-inner,.page-gr
   <nav class="nav-bar" aria-label="പ്രധാന നാവിഗേഷൻ">
     <div class="nav-inner">
       <div style="width:100%;">
-        <button type="button" class="mobile-menu-toggle" id="mobile-nav-btn" onclick="toggleMobileNav()">
+        <button type="button" class="mobile-menu-toggle" id="mobile-nav-btn" aria-expanded="false" aria-controls="main-nav-tabs" onclick="toggleMobileNav()">
           <span id="mobile-active-label">ഹോം ഡാഷ്‌ബോർഡ്</span>
           <span>☰ മെനു</span>
         </button>
@@ -1005,7 +1056,7 @@ html,body{width:100%;min-height:100%;margin:0} .header-inner,.nav-inner,.page-gr
     </div>
   </nav>
 
-  <div class="v2-global"><div class="v2-global-inner"><label for="global-search">🔍 EduScope Search • പാഠം / പേപ്പർ</label><input id="global-search" class="input-control" placeholder="ICT, സമാന്തരശ്രേണികൾ, ES27-001, 2026 Biology…" oninput="v2GlobalSearch()" autocomplete="off"></div><div id="global-search-results" class="v2-global-results" hidden aria-live="polite"></div></div><main class="page-grid">
+  <div class="v2-global"><div class="v2-global-inner"><label for="global-search">🔍 EduScope Search • പാഠം / പേപ്പർ</label><input id="global-search" type="search" aria-controls="global-search-results" class="input-control" placeholder="ICT, സമാന്തരശ്രേണികൾ, ES27-001, 2026 Biology…" oninput="v2GlobalSearch()" autocomplete="off"></div><div id="global-search-results" class="v2-global-results" hidden aria-live="polite"></div></div><main class="page-grid">
     <!-- Future Class Level Notice Banner (hidden when SSLC active) -->
     <div id="future-class-banner" class="callout-warn" style="display:none;">
       <strong id="future-class-title">Plus One (Class 11) മൊഡ്യൂൾ</strong>
@@ -1017,19 +1068,45 @@ html,body{width:100%;min-height:100%;margin:0} .header-inner,.nav-inner,.page-gr
 
     <!-- 1. HOME DASHBOARD -->
     <section id="view-home" class="view-panel active" aria-labelledby="home-title">
-      <div class="section-head">
+      <div class="study-hero">
         <div>
-          <span class="chip" data-status="ok">2025 പരിഷ്കരിച്ച SCERT സിലബസ് • SSLC 2027</span>
-          <h2 class="title" id="home-title" style="margin-top:0.5rem;">സ്വാഗതം, കേരള വിദ്യാർത്ഥികൾക്കായി EduScope Kerala</h2>
-          <p class="lede">ശാസ്ത്രീയമായി പരിശോധിച്ച SCERT പാഠപുസ്തകങ്ങളും 75 ചോദ്യപേപ്പറുകളുടെ തെളിവുകളും അടിസ്ഥാനമാക്കി നിർമ്മിച്ച മലയാളം പഠന വേദി. ഭാവിയിൽ Plus One, Plus Two, ഉന്നത ക്ലാസുകളിലേക്കും വ്യാപിപ്പിക്കുന്ന ഘടന.</p>
+          <strong class="study-year">SSLC 2027 · SCERT Kerala</strong>
+          <h2 id="home-title">ഇന്ന് എന്ത് പഠിക്കാം?</h2>
+          <p>78 അധ്യായങ്ങൾ പഠിക്കാം. 75 ചോദ്യപേപ്പറുകളും ക്വിസുകളും ഉപയോഗിച്ച് പരിശീലിക്കാം.</p>
+          <div class="study-actions">
+            <button class="btn btn-primary" onclick="v2OpenLesson(appState.activeChapterId)">പഠനം തുടങ്ങാം →</button>
+            <button class="btn btn-secondary" onclick="switchView('planner')">പഠന പ്ലാനർ</button>
+          </div>
         </div>
-        <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-          <button type="button" class="btn btn-primary" onclick="switchView('chapters', 'അധ്യായ പഠനം')">അധ്യായങ്ങൾ പഠിക്കാം</button>
-          <button type="button" class="btn btn-secondary" onclick="switchView('planner', 'പഠന പ്ലാനർ')">പഠന പ്ലാൻ തയ്യാറാക്കാം</button>
-        </div>
+        <svg class="study-art" aria-hidden="true" viewBox="0 0 400 230" fill="none">
+          <defs>
+            <g id="study-book">
+              <path d="M210 0H23Q0 0 0 18T23 36H210" fill="currentColor"/>
+              <path d="M205 6H97Q87 6 87 18T97 30H205Q201 18 205 6" fill="#fffdf3"/>
+              <path d="M103 14H202M110 22H202" stroke="#d1dbd8" stroke-width="2"/>
+              <path d="M24 3V33M31 3V33" stroke="white" stroke-opacity=".42" stroke-width="3"/>
+            </g>
+          </defs>
+          <circle cx="304" cy="178" r="132" fill="#bcebe1"/>
+          <circle cx="388" cy="194" r="75" fill="#ffcd56"/>
+          <path d="M0 230Q58 85 176 175T400 168V230" fill="#8fdacc"/>
+          <g class="study-atom" stroke="#086861" stroke-width="3">
+            <ellipse cx="227" cy="64" rx="54" ry="19"/>
+            <ellipse cx="227" cy="64" rx="54" ry="19" transform="rotate(60 227 64)"/>
+            <ellipse cx="227" cy="64" rx="54" ry="19" transform="rotate(-60 227 64)"/>
+            <circle cx="227" cy="64" r="10" fill="#14304a" stroke="none"/>
+            <circle cx="174" cy="60" r="6" fill="#ffbd31"/><circle cx="249" cy="110" r="6" fill="#ffbd31"/>
+          </g>
+          <use href="#study-book" x="120" y="194" color="#15334d"/>
+          <use href="#study-book" x="134" y="158" color="#ffb932"/>
+          <use href="#study-book" x="117" y="122" color="#00867a"/>
+          <g transform="rotate(10 86 157)"><rect x="83" y="73" width="21" height="112" rx="3" fill="#ffbd31"/>
+            <path d="M84 84h11m-11 10h6m-6 10h11m-11 10h6m-6 10h11m-11 10h6" stroke="#77552b" stroke-width="2"/></g>
+          <path d="M62 164L47 100L50 83L60 97L75 164" fill="#183953"/><path d="M48 100L50 88L59 97" fill="#ffd28f"/>
+          <path d="M41 149H106L98 222Q97 230 88 230H59Q50 230 49 222Z" fill="#007a70"/>
+          <path d="M44 159H103" stroke="#51c6ad" stroke-width="5"/>
+        </svg>
       </div>
-
-<div class="v2-promo"><div><span class="chip" data-status="ok">Published • Launch promo</span><br><strong>EduScope Kerala — SSLC 2027 Animation Classes</strong><p class="kpi-caption">മലയാളം വിദ്യാഭ്യാസ വേദിയിലേക്ക് സ്വാഗതം. ഇത് ES27 പാഠം അല്ല.</p></div><a class="btn btn-primary" href="https://www.youtube.com/shorts/QC1cP4DqY2U" target="_blank" rel="noopener noreferrer">▶ Watch Launch Promo</a></div>
       <!-- Countdown & Progress KPIs -->
       <div class="card-grid">
         <div class="status-card" data-status="blue">
@@ -1057,6 +1134,7 @@ html,body{width:100%;min-height:100%;margin:0} .header-inner,.nav-inner,.page-gr
         </div>
       </div>
 
+<div class="v2-promo"><div><span class="chip" data-status="ok">Published • Launch promo</span><br><strong>EduScope Kerala — SSLC 2027 Animation Classes</strong><p class="kpi-caption">മലയാളം വിദ്യാഭ്യാസ വേദിയിലേക്ക് സ്വാഗതം. ഇത് ES27 പാഠം അല്ല.</p></div><a class="btn btn-primary" href="https://www.youtube.com/shorts/QC1cP4DqY2U" target="_blank" rel="noopener noreferrer">▶ Watch Launch Promo</a></div>
       <!-- Today's Planned Lessons + Next Exam Schedule -->
       <div class="card-grid-2">
         <div class="panel">
@@ -1478,7 +1556,7 @@ html,body{width:100%;min-height:100%;margin:0} .header-inner,.nav-inner,.page-gr
             </div>
             <p class="subhead" id="quiz-question-text"></p>
             <div id="quiz-options-list" style="display:grid; gap:0.5rem;"></div>
-            <div id="quiz-explanation-box" class="status-card" style="display:none;"></div>
+            <div id="quiz-explanation-box" aria-live="polite" class="status-card" style="display:none;"></div>
             <div style="display:flex; justify-content:space-between; gap:0.5rem; margin-top:0.5rem;">
               <button type="button" class="btn btn-ghost" onclick="prevQuizQuestion()">മുമ്പത്തെ ചോദ്യം</button>
               <button type="button" class="btn btn-primary" onclick="nextQuizQuestion()">അടുത്ത ചോദ്യം</button>
@@ -2647,17 +2725,19 @@ function submitQuizAttempt(qId, optIdx) {
   persistState();
 }
 
-function nextQuizQuestion() {
-  if (!filteredQuiz.length) return;
-  currentQuizIdx = (currentQuizIdx + 1) % filteredQuiz.length;
-  renderQuizQuestion();
+function moveQuiz(step){
+ const current=filteredQuiz[currentQuizIdx];
+ if(!current)return;
+ retryQuestion=null;
+ if(v2El("quiz-weak-only").checked && appState.quizAnswers[current.id]===current.correct){
+   filteredQuiz.splice(currentQuizIdx,1);
+   if(step>0)step=0;
+ }
+ currentQuizIdx=filteredQuiz.length?(currentQuizIdx+step+filteredQuiz.length)%filteredQuiz.length:0;
+ renderQuizQuestion();
 }
-
-function prevQuizQuestion() {
-  if (!filteredQuiz.length) return;
-  currentQuizIdx = (currentQuizIdx - 1 + filteredQuiz.length) % filteredQuiz.length;
-  renderQuizQuestion();
-}
+function nextQuizQuestion(){moveQuiz(1);}
+function prevQuizQuestion(){moveQuiz(-1);}
 
 function resetQuizScores(btn) {
   if (btn && btn.dataset.armed !== `true`) {
@@ -2670,7 +2750,9 @@ function resetQuizScores(btn) {
     btn.textContent = `സ്കോർ പുനഃസജ്ജമാക്കുക`;
   }
   appState.quizAnswers = {};
-  renderQuizQuestion();
+  v2El("quiz-weak-only").checked=false;
+  filterQuiz();
+  generateStudyPlan();
   updateProgressUI();
   persistState();
 }
@@ -2939,12 +3021,27 @@ function v2TodayIST() {
 }
 function v2Status(s){return ({Published:"പ്രസിദ്ധീകരിച്ചത്",Scheduled:"ഷെഡ്യൂൾ ചെയ്തത്",Planned:"ആസൂത്രിതം"})[s] || "സ്ഥിതി സ്ഥിരീകരിച്ചിട്ടില്ല";}
 function v2Badge(s){return s==="Published"?"ok":s==="Scheduled"?"blue":"info";}
-function v2TextIncludes(q, ...parts){const s=parts.flat(Infinity).filter(Boolean).join(" ").toLocaleLowerCase();return !q || s.includes(q.toLocaleLowerCase());}
+function v2TextIncludes(q, ...parts){const s=parts.flat(Infinity).filter(Boolean).join(" ").toLocaleLowerCase();return q.normalize().toLocaleLowerCase().trim().split(/\s+/).every(word=>s.normalize().includes(word));}
 function v2Query(id){return (v2El(id)?.value||"").trim();}
 const v2NavNames={home:"ഹോം",subjects:"വിഷയ ലൈബ്രറി",chapters:"അധ്യായ പഠനം",exams:"പരീക്ഷാ പേപ്പറുകൾ",priority:"പ്രയോറിറ്റി",calendar:"വീഡിയോ കലണ്ടർ",quiz:"ക്വിസ്",planner:"പഠന പ്ലാനർ",sources:"സ്രോതസ്സുകൾ"};
+function restoreSection(){
+ const section=location.hash.slice(1);
+ switchView(Object.hasOwn(v2NavNames,section)?section:"home",undefined,false);
+}
+window.addEventListener("popstate",restoreSection);
+document.addEventListener("keydown",event=>{
+ if(event.key!=="Escape")return;
+ if(!v2El("global-search-results").hidden){v2ClearGlobalSearch();v2El("global-search").focus();}
+ else if(v2El("main-nav-tabs").classList.contains("open")){toggleMobileNav();v2El("mobile-nav-btn").focus();}
+});
 const v2OriginalSwitchView=switchView;
-switchView=function(viewId,label){
+switchView=function(viewId,label,record=true){
   if(!Object.keys(v2NavNames).includes(viewId))return;
+  if(record && location.hash!=="#"+viewId)history.pushState(null,"","#"+viewId);
+  v2ClearGlobalSearch();
+  document.querySelectorAll(".view-panel.active .edu-video-frame").forEach(frame=>{
+    if(!frame.closest("#view-"+viewId))frame.remove();
+  });
   v2OriginalSwitchView(viewId,label||v2NavNames[viewId]);
   if(viewId==="home")renderHome(); if(viewId==="planner")generateStudyPlan();
   document.querySelectorAll(".nav-btn").forEach(el=>el.setAttribute("aria-current",el.dataset.view===viewId?"page":"false"));
@@ -2959,9 +3056,9 @@ selectClassLevel=function(level) {
  if(level!=="sslc")switchView("home"); // keep active SSLC content explicitly separate
 };
 updateCountdowns=function() {
- const now=new Date(), labels=[["countdown-main-days","2027-03-01T09:30:00+05:30"],["countdown-model-days","2027-02-16T09:30:00+05:30"]];
- for(const [id,d] of labels){let n=Math.ceil((new Date(d)-now)/86400000);if(v2El(id))v2El(id).textContent=n>0?`${n} ദിവസം`:n===0?"ഇന്ന് / Today":"ആരംഭിച്ചു / Started";}
- if(v2El("countdown-it-days"))v2El("countdown-it-days").textContent=Math.max(0,Math.ceil((new Date("2027-02-01T09:30:00+05:30")-now)/86400000));
+ const today=Date.parse(v2TodayIST()), labels=[["countdown-main-days","2027-03-01T09:30:00+05:30"],["countdown-model-days","2027-02-16T09:30:00+05:30"]];
+ for(const [id,d] of labels){let n=(Date.parse(d.slice(0,10))-today)/86400000;if(v2El(id))v2El(id).textContent=n>0?`${n} ദിവസം`:n===0?"ഇന്ന് / Today":"ആരംഭിച്ചു / Started";}
+ if(v2El("countdown-it-days"))v2El("countdown-it-days").textContent=Math.max(0,(Date.parse("2027-02-01")-today)/86400000);
  if(v2El("countdown-ref-note"))v2El("countdown-ref-note").textContent="IST • ഔദ്യോഗിക അറിയിപ്പിന്റെ തീയതികൾ; സ്കൂൾ വഴി അന്തിമ സ്ഥിരീകരണം";
 };
 renderHome=function() {
@@ -3010,7 +3107,10 @@ function v2OpenLesson(id) {
  const lesson=V2_LESSON_BY_ID.get(id);
  v2El("chapter-search").value="";
  if(!v2SubjectMatch(lesson.subject,v2El("chapter-subject-filter").value))v2El("chapter-subject-filter").value="all";
- selectChapter(id); switchView("chapters"); 
+ selectChapter(id); switchView("chapters");
+ const tabs=v2El("chapter-selector-tabs"), selected=tabs.querySelector(".active");
+ if(selected)tabs.scrollTop+=selected.getBoundingClientRect().top-tabs.getBoundingClientRect().top;
+ v2El("chapter-detail-container").scrollIntoView({block:"start"}); 
 }
 renderChapterTabs=function(){
  let subject=v2El("chapter-subject-filter").value, q=v2Query("chapter-search");
@@ -3072,7 +3172,7 @@ renderCalendar=function(){
  v2El("calendar-count").textContent=`${rows.length} / 153 verified schedule rows · snapshot ${V2_SNAPSHOT}`;
  v2El("calendar-table-body").innerHTML=rows.length?rows.map(ep=>`<tr data-episode-id="${ep.id}"><td class="num-cell"><strong>${ep.id}</strong></td><td class="num-cell">${v2Esc(ep.date)}<br><span class="kpi-caption">${v2Esc(ep.time)} IST</span></td><td>${v2Esc(ep.subject)}</td><td>${V2_LESSON_BY_ID.has(ep.id)?`<button class="v2-textlink" onclick="v2OpenLesson('${ep.id}')">${v2Esc(ep.title)}</button>`:v2Esc(ep.title)}</td><td><span class="chip" data-status="${v2Badge(ep.status)}">${v2Status(ep.status)} · ${ep.status}</span></td><td>${ep.status==="Published"&&ep.videoUrl?v2Link(ep.videoUrl,"Watch"):"പ്രസിദ്ധീകരണത്തിന് ശേഷം"}</td></tr>`).join(""):`<tr><td colspan="6">No matching lessons.</td></tr>`;
 };
-function v2LessonQuiz(id){let l=V2_LESSON_BY_ID.get(id);if(!l)return;v2El("quiz-subject-select").value=l.subject;v2PopulateQuizLessonOptions();v2El("quiz-lesson-select").value=id;filterQuiz();switchView("quiz");}
+function v2LessonQuiz(id){let l=V2_LESSON_BY_ID.get(id);if(!l)return;v2El("quiz-weak-only").checked=false;v2El("quiz-subject-select").value=l.subject;v2PopulateQuizLessonOptions();v2El("quiz-lesson-select").value=id;filterQuiz();switchView("quiz");}
 function v2PopulateQuizLessonOptions(){
  const subject=v2El("quiz-subject-select").value;
  const el=v2El("quiz-lesson-select"); const prev=el.value;
@@ -3080,7 +3180,16 @@ function v2PopulateQuizLessonOptions(){
  el.innerHTML='<option value="all">എല്ലാ പാഠങ്ങളും (All lessons)</option>'+options.map(l=>`<option value="${l.id}">${v2Esc(l.id+" • "+l.title)}</option>`).join("");
  if(options.some(l=>l.id===prev))el.value=prev;
 }
+let retryQuestion=null;
+function retryIncorrect(){
+ const q=filteredQuiz[currentQuizIdx];
+ if(!q||appState.quizAnswers[q.id]===undefined||appState.quizAnswers[q.id]===q.correct)return;
+ retryQuestion=q.id;
+ renderQuizQuestion();
+ v2El("quiz-options-list").querySelector("button")?.focus();
+}
 filterQuiz=function(){
+ retryQuestion=null;
  v2PopulateQuizLessonOptions();
  const s=v2El("quiz-subject-select").value, lesson=v2El("quiz-lesson-select").value, weak=v2El("quiz-weak-only").checked;
  filteredQuiz=QUIZ_BANK.filter(q=>v2SubjectMatch(q.subject,s)&&(lesson==="all"||q.lessonId===lesson)&&(!weak||(appState.quizAnswers[q.id]!==undefined&&appState.quizAnswers[q.id]!==q.correct)));
@@ -3090,12 +3199,24 @@ renderQuizQuestion=function(){
  const q=filteredQuiz[currentQuizIdx],meta=v2El("quiz-meta-label"),source=v2El("quiz-source-chip"),question=v2El("quiz-question-text"),opts=v2El("quiz-options-list"),exp=v2El("quiz-explanation-box");
  exp.style.display="none";
  if(!q){meta.textContent="0 / 0";source.textContent="";question.textContent="ഈ ഫിൽട്ടറിൽ സ്ഥിരീകരിച്ച ചോദ്യങ്ങളില്ല.";opts.innerHTML="";return;}
- const a=appState.quizAnswers[q.id],answered=a!==undefined;
+ const a=appState.quizAnswers[q.id],answered=a!==undefined&&retryQuestion!==q.id;
  meta.textContent=`${q.subject} • ${currentQuizIdx+1}/${filteredQuiz.length}`;source.textContent=q.source;question.textContent=q.question;
  opts.innerHTML=q.options.map((o,i)=>`<button type="button" class="quiz-option ${answered?(i===q.correct?"selected-correct":i===a?"selected-wrong":""):""}" ${answered?"disabled":""} onclick="submitQuizAttempt('${v2Esc(q.id)}',${i})">${v2Esc(o)}</button>`).join("");
- if(answered){exp.dataset.status=a===q.correct?"ok":"alert";exp.style.display="block";exp.innerHTML=`<strong>${a===q.correct?"ശരിയുത്തരം ✓":"തെറ്റായ ഉത്തരം ✕"}</strong><p>${v2Esc(q.explanation)}</p><p class="kpi-caption">${v2Esc(q.source)}</p>`;}
+ if(answered){exp.dataset.status=a===q.correct?"ok":"alert";exp.style.display="block";exp.innerHTML=`<strong>${a===q.correct?"ശരിയുത്തരം ✓":"തെറ്റായ ഉത്തരം ✕"}</strong><p>${v2Esc(q.explanation)}</p><p class="kpi-caption">${v2Esc(q.source)}</p>`;
+ if(a!==q.correct)exp.insertAdjacentHTML("beforeend",'<button class="btn btn-secondary" onclick="retryIncorrect()">വീണ്ടും ശ്രമിക്കുക</button>');
+ }
 };
-submitQuizAttempt=function(id,i){const q=QUIZ_BANK.find(x=>x.id===id);if(!q||!Number.isInteger(i)||i<0||i>=q.options.length||appState.quizAnswers[id]!==undefined)return;appState.quizAnswers[id]=i;renderQuizQuestion();updateProgressUI();generateStudyPlan();persistState();};
+submitQuizAttempt=function(id,i){
+ const q=filteredQuiz[currentQuizIdx];
+ if(!q||id!==q.id||!Number.isInteger(i)||i<0||i>=q.options.length)return;
+ if(appState.quizAnswers[id]!==undefined&&retryQuestion!==id)return;
+ retryQuestion=null;
+ appState.quizAnswers[id]=i;
+ renderQuizQuestion();
+ updateProgressUI();
+ generateStudyPlan();
+ persistState();
+};
 function v2FilterFlashcards(){
  const subject=v2El("flash-subject-select").value;
  v2Flashcards=FLASHCARDS.filter(c=>v2SubjectMatch(c.subject,subject));
@@ -3175,16 +3296,29 @@ initApp=async function(){
 function v2GlobalSearch() {
  const q=v2Query("global-search"); const pane=v2El("global-search-results");
  if(!q){pane.innerHTML="";pane.hidden=true;return;}
- const l=V2_LESSONS.filter(x=>v2TextIncludes(q,x.id,x.subject,x.title,x.englishTitle,x.topics));
- const p=V2_PAPERS.filter(x=>v2TextIncludes(q,x.title,x.subject,x.year,x.set));
+ const l=V2_LESSONS.filter(x=>v2TextIncludes(q,x.id,x.subject,x.title,x.englishTitle,x.topics,x.objectives));
+ const p=V2_PAPERS.filter(x=>v2TextIncludes(q,x.title,x.subject,x.type,x.set,x.year,x.id));
  pane.hidden=false;pane.innerHTML=`<strong>${l.length} lessons • ${p.length} papers</strong>`+
  l.slice(0,8).map(x=>`<button type="button" class="v2-textlink" onclick="v2OpenLesson('${x.id}');v2ClearGlobalSearch()">${v2Esc(x.id+" • "+x.title+" • "+x.subject)}</button>`).join("")+
  p.slice(0,6).map(x=>`<button type="button" class="v2-textlink" onclick="v2OpenPaper('${x.id}');v2ClearGlobalSearch()">PDF • ${v2Esc(x.title)}</button>`).join("")+
- (l.length>8||p.length>6?`<button class="btn btn-ghost" onclick="v2GlobalMore()">എല്ലാ പാഠ ഫലങ്ങളും കാണുക →</button>`:"");
+ (l.length>8?`<button class="btn btn-ghost" onclick="v2GlobalMore()">എല്ലാ പാഠങ്ങളും (${l.length}) →</button>`:"")+
+ (p.length>6?`<button class="btn btn-ghost" onclick="showPaperMatches()">എല്ലാ പേപ്പറുകളും (${p.length}) →</button>`:"")+
+ (!p.length&&!l.length?"<p>ഫലം ലഭിച്ചില്ല. വിഷയം, വർഷം അല്ലെങ്കിൽ പാഠത്തിന്റെ പേര് നൽകുക.</p>":"");
+}
+function resetPaperFilters(){
+ for(const id of ["exam-subject-filter","exam-type-filter","exam-syllabus-filter","exam-year-filter"])v2El(id).value="all";
+ v2PaperDetailsClose();
+}
+function showPaperMatches(){
+ resetPaperFilters();
+ v2El("paper-search").value=v2Query("global-search");
+ renderExams();
+ switchView("exams");
+ v2El("paper-search").scrollIntoView({block:"center"});
 }
 function v2ClearGlobalSearch(){v2El("global-search").value="";v2GlobalSearch();}
-function v2GlobalMore(){const q=v2El("global-search").value;v2El("chapter-search").value=q;v2El("chapter-subject-filter").value="all";renderChapterTabs();switchView("chapters");v2ClearGlobalSearch();}
-function v2OpenPaper(id){for(const s of ["exam-subject-filter","exam-type-filter","exam-syllabus-filter","exam-year-filter"])v2El(s).value="all";v2El("paper-search").value="";renderExams();switchView("exams");v2PaperDetails(id);}
+function v2GlobalMore(){const q=v2El("global-search").value;v2El("chapter-search").value=q;v2El("chapter-subject-filter").value="all";v2LessonFilterChanged();switchView("chapters");}
+function v2OpenPaper(id){resetPaperFilters();v2El("paper-search").value="";renderExams();switchView("exams");v2PaperDetails(id);}
 // Validate educational simulation inputs, correct ray geometry, avoid medical interpretations.
 const v2OriginalAP=updateAPLab;
 updateAPLab=function(){
@@ -3279,9 +3413,17 @@ async function eduLoadPublicVideos(){
   }
   eduSyncState=manifest.lastSuccess?"Last successful public-feed check: "+new Date(manifest.lastSuccess).toLocaleString("en-IN",{timeZone:"Asia/Kolkata"})+" IST":"No successful automatic feed check recorded yet";
  }catch{eduSyncState="Automatic feed data unavailable; official playlists and verified launch promo remain accessible.";}
- renderHome();renderActiveChapter();renderCalendar();
+ renderHome();if(v2El("chapter-selector-tabs").querySelector("button"))renderActiveChapter();renderCalendar();
 }
-const eduBaseInit=initApp;initApp=async function(){await eduBaseInit();await eduLoadPublicVideos();};
+const eduBaseInit=initApp;initApp=async function(){await eduBaseInit();
+ if(location.hash)restoreSection();
+ else document.querySelector('.nav-btn.active').setAttribute("aria-current","page");
+ let day=v2TodayIST();
+ setInterval(()=>{
+   const next=v2TodayIST();
+   if(next!==day){day=next;updateCountdowns();renderHome();generateStudyPlan();}
+ },60000);
+ await eduLoadPublicVideos();};
 
 initApp();
 </script>

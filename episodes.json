@@ -843,7 +843,7 @@
     "id": "ES27-P028",
     "date": "2027-02-14",
     "time": "20:00",
-    "subject": "Malayalam AT",
+    "subject": "Malayalam I",
     "title": "Malayalam I • 2026 Public examination",
     "englishTitle": ""
   },
@@ -851,7 +851,7 @@
     "id": "ES27-P029",
     "date": "2027-02-15",
     "time": "17:00",
-    "subject": "Malayalam BT",
+    "subject": "Malayalam II",
     "title": "Malayalam II • 2026 Public examination",
     "englishTitle": ""
   },
@@ -939,7 +939,7 @@
     "id": "ES27-P040",
     "date": "2027-02-20",
     "time": "20:00",
-    "subject": "Malayalam AT",
+    "subject": "Malayalam I",
     "title": "Malayalam I • 2025 Public examination",
     "englishTitle": ""
   },
@@ -947,7 +947,7 @@
     "id": "ES27-P041",
     "date": "2027-02-21",
     "time": "9:00",
-    "subject": "Malayalam AT",
+    "subject": "Malayalam I",
     "title": "Malayalam I • 2024 Public examination",
     "englishTitle": ""
   },
@@ -955,7 +955,7 @@
     "id": "ES27-P042",
     "date": "2027-02-21",
     "time": "20:00",
-    "subject": "Malayalam AT",
+    "subject": "Malayalam I",
     "title": "Malayalam I • 2023 Public examination",
     "englishTitle": ""
   },
@@ -963,7 +963,7 @@
     "id": "ES27-P043",
     "date": "2027-02-22",
     "time": "17:00",
-    "subject": "Malayalam AT",
+    "subject": "Malayalam I",
     "title": "Malayalam I • 2022 Public examination",
     "englishTitle": ""
   },
@@ -971,7 +971,7 @@
     "id": "ES27-P044",
     "date": "2027-02-22",
     "time": "20:00",
-    "subject": "Malayalam BT",
+    "subject": "Malayalam II",
     "title": "Malayalam II • 2025 Public examination",
     "englishTitle": ""
   },
@@ -979,7 +979,7 @@
     "id": "ES27-P045",
     "date": "2027-02-23",
     "time": "17:00",
-    "subject": "Malayalam BT",
+    "subject": "Malayalam II",
     "title": "Malayalam II • 2024 Public examination",
     "englishTitle": ""
   },
@@ -987,7 +987,7 @@
     "id": "ES27-P046",
     "date": "2027-02-23",
     "time": "20:00",
-    "subject": "Malayalam BT",
+    "subject": "Malayalam II",
     "title": "Malayalam II • 2023 Public examination",
     "englishTitle": ""
   },
@@ -995,7 +995,7 @@
     "id": "ES27-P047",
     "date": "2027-02-24",
     "time": "17:00",
-    "subject": "Malayalam BT",
+    "subject": "Malayalam II",
     "title": "Malayalam II • 2022 Public examination",
     "englishTitle": ""
   },

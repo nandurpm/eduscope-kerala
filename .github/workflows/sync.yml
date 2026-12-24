@@ -1,0 +1,33 @@
+name: Update public YouTube library
+on:
+  workflow_dispatch:
+  schedule:
+    # 09:20, 17:20, 20:20 IST. GitHub schedules may run late.
+    - cron: '50 3 * * *'
+    - cron: '50 11 * * *'
+    - cron: '50 14 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: eduscope-youtube-library
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Validate matching
+        run: python3 -m unittest -v test_sync_videos
+      - name: Update public video manifest
+        run: python3 sync_videos.py
+      - name: Commit only the public manifest
+        run: |
+          git diff --quiet -- videos.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- videos.json
+          git commit -m "Refresh EduScope public video library"
+          git push origin HEAD:main

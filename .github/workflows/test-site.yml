@@ -1,0 +1,18 @@
+name: EduScope regression tests
+on:
+  push:
+    paths: ['index.html', 'episodes.json', 'sync_videos.py', 'test_sync_videos.py', 'test_site.cjs', '.github/workflows/test-site.yml']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest -v test_sync_videos
+      - run: node --test test_site.cjs

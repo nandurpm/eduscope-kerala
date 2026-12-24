@@ -7,6 +7,18 @@ REG=[{'id':'ES27-001','date':'2026-12-24','time':'17:00','title':'സമാന�
 BASE={'channelId':CHANNEL,'episodes':{}}
 def rec(title='Arithmetic Sequences | SSLC',desc='',id='abcdefghijk'):return {'title':title,'description':desc,'videoId':id,'publishedAt':'2026-12-24T12:00:00Z'}
 class Tests(unittest.TestCase):
+ def test_generic_units_require_id(self):
+  rows=json.loads(Path(__file__).with_name('episodes.json').read_text())
+  now=datetime(2027,4,1,tzinfo=timezone.utc)
+  units=[r for r in rows if r['subject']=='Hindi' and r['englishTitle'].startswith('Unit ')]
+  self.assertEqual(len(units),5)
+  for r in units:
+   label=r['englishTitle']
+   for title in ['Physics | '+label, r['title'], r['title']+' ('+label+')']:
+    self.assertIsNone(match(rec(title),rows,now))
+   self.assertEqual(match(rec(label+' | '+r['id']),rows,now),r['id'])
+   self.assertEqual(match(rec(label,'Episode ID: '+r['id']),rows,now),r['id'])
+
  def test_all_master_slots(self):
   rows=json.loads((Path(__file__).resolve().parent/'episodes.json').read_text())
   self.assertEqual(len(rows),153);self.assertEqual(len({r['id'] for r in rows}),153)

@@ -41,6 +41,9 @@ def parse_feed(raw,now):
         seen.add(vid);records.append({'videoId':vid,'title':title,'description':desc,'publishedAt':pub})
     return records
 
+# Generic labels are reused across subjects, even when unique in the register.
+GENERIC = re.compile(r"(?:unit|chapter|lesson|part|इकाई|अध्याय|യൂണിറ്റ്|അധ്യായം)[ .:#-]*(?:[0-9०-९൦-൯]+|[ivxlcdm]+)")
+
 def match(record,reg,now):
     ids={r['id']:r for r in reg}
     tokens={f'ES27-{x.upper()}' for x in EP.findall(record['title'])}
@@ -55,6 +58,8 @@ def match(record,reg,now):
     for r in reg:
         if r['id'].startswith('ES27-P') or slot(r)>now:continue
         titles=(r['title'],r['englishTitle'])
+        if any(GENERIC.fullmatch(norm(t)) for t in titles):
+            continue  # Require explicit episode ID, including for bilingual titles.
         aliases=[*titles]
         if all(titles): aliases.extend((f'{titles[0]} ({titles[1]})',f'{titles[1]} ({titles[0]})'))
         for alias in aliases:

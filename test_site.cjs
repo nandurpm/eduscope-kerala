@@ -1,0 +1,118 @@
+// Run with node --test test_site.cjs. Exercise the shipped code without network requests.
+const {test}=require("node:test");
+const assert=require("node:assert/strict");
+const vm=require("node:vm");
+const fs=require("node:fs");
+const html=fs.readFileSync(__dirname+"/index.html","utf8");
+const source=html.split("<script>")[1].split("</script>")[0].replace(/\ninitApp\(\);\s*$/, "");
+const data=html.split('id="study-data">')[1].split("</script>")[0];
+function run(code){
+  const elements=new Map();
+  function getElementById(id){
+    if(!elements.has(id)) elements.set(id,{
+      value:id.includes("search")?"":"all",checked:false,style:{},dataset:{},
+      textContent:id==="study-data"?data:"",innerHTML:"",
+      insertAdjacentHTML(_,value){this.innerHTML+=value},querySelector(){return null}
+    });
+    return elements.get(id);
+  }
+  const context={assert,document:{getElementById,addEventListener(){}},window:{addEventListener(){}}};
+  vm.runInNewContext(source+"\n"+code,context);
+}
+
+test("Each 49-question shuffle uses all four slots without changing saved answers",()=>run(`
+ assert.equal(QUIZ_BANK.length,49);
+ for(let round=0;round<20;round++){
+   shuffleQuiz();
+   const counts=[0,0,0,0];
+   for(const q of QUIZ_BANK){
+     const order=optionOrders.get(q.id);
+     assert.equal([...order].sort().join(),"0,1,2,3");
+     counts[order.indexOf(q.correct)]++;
+     currentQuizIdx=filteredQuiz.indexOf(q);
+     appState.quizAnswers[q.id]=q.correct;
+     renderQuizQuestion();
+     const buttons=v2El("quiz-options-list").innerHTML.split("<button").slice(1);
+     assert.equal(buttons.length,4);
+     order.forEach((index,i)=>{
+       assert.ok(buttons[i].includes(","+index+")"));
+       assert.ok(buttons[i].includes(v2Esc(q.options[index])));
+       assert.equal(buttons[i].includes("selected-correct"),index===q.correct);
+     });
+   }
+   assert.deepEqual(counts.sort(),[12,12,12,13]);
+ }
+`));
+
+test("Incorrect retries update canonical score and weak review",()=>run(`
+ filterQuiz();
+ const q=filteredQuiz[0], wrong=(q.correct+1)%4;
+ submitQuizAttempt(q.id,wrong);
+ assert.equal(v2NormalizeState(appState).quizAnswers[q.id],wrong);
+ v2El("quiz-weak-only").checked=true;
+ filterQuiz();
+ assert.equal(filteredQuiz.length,1);
+ retryIncorrect();
+ submitQuizAttempt(q.id,q.correct);
+ nextQuizQuestion();
+ assert.equal(filteredQuiz.length,0);
+ assert.equal(appState.quizAnswers[q.id],q.correct);
+`));
+
+test("Slot transitions match the master register, including Sundays and published exceptions",()=>run(`
+ const first=V2_CALENDAR[0], second=V2_CALENDAR[1];
+ assert.equal(refreshSlots(Date.parse("2026-12-24T11:29:59Z")),false);
+ assert.equal(refreshSlots(Date.parse("2026-12-24T11:30:00Z")),true);
+ assert.equal(first.status,"Awaiting upload");
+ second.status="Published";
+ refreshSlots(Date.parse("2027-04-01T00:00:00Z"));
+ assert.equal(second.status,"Published");
+ assert.equal(V2_CALENDAR.filter(ep=>ep.status==="Awaiting upload").length,152);
+ v2El("cal-status-filter").value="Awaiting upload";
+ renderCalendar();
+ assert.match(v2El("calendar-count").textContent,/^152 /);
+`));
+
+test("All 153 embedded slots agree with episodes.json",()=>{
+ const rows=JSON.parse(data).calendar;
+ const master=JSON.parse(fs.readFileSync(__dirname+"/episodes.json"));
+ assert.equal(rows.length,master.length);
+ for(const row of rows){
+   const match=master.find(x=>x.id===row.id);
+   assert.equal(row.date,match.date);
+   assert.equal(row.time.padStart(5,"0"),match.time);
+ }
+});
+
+test("Exam labels include both endpoints and expire the following day",()=>run(`
+ for(const [id,start,end] of [["it","2027-02-01","2027-02-15"],["model","2027-02-16","2027-02-20"],["main","2027-03-01","2027-03-01"]]){
+   function label(date){
+     v2TodayIST=()=>date;
+     updateCountdowns();
+     return v2El("countdown-"+id+"-days").textContent;
+   }
+   assert.match(label(start),/Today/);
+   assert.match(label(end),/Today|In progress/);
+   assert.match(label(new Date(Date.parse(end)+86400000).toISOString().slice(0,10)),/Completed/);
+ }
+`));
+
+test("All papers grouped once, core subjects first, single-subject search expanded",()=>run(`
+ renderExams();
+ const grid=v2El("exams-grid");
+ assert.equal((grid.innerHTML.match(/data-paper-id=/g)||[]).length,75);
+ assert.equal(V2_PAPERS.at(-1).subject,"Additional Hindi");
+ assert.ok(!grid.innerHTML.includes(".pdf</h4>"));
+ assert.ok(!grid.innerHTML.includes("<details open"));
+ v2El("paper-search").value="2026 Biology";
+ renderExams();
+ assert.match(grid.innerHTML,/<details open>/);
+ assert.match(grid.innerHTML,/Biology · Model 2026 · Set A/);
+ assert.equal((grid.innerHTML.match(/data-paper-id=/g)||[]).length,4);
+`));
+
+test("Homepage study actions precede the countdown and all nine sections remain",()=>{
+ assert.ok(html.indexOf('id="home-today-lessons"')<html.indexOf('id="countdown-main-days"'));
+ assert.equal((html.match(/<section id="view-/g)||[]).length,9);
+ assert.equal((source.match(/function eduLoadPublicVideos/g)||[]).length,1);
+});

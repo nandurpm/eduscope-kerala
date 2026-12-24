@@ -1,0 +1,54 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>EduScope browser smoke test</title>
+<pre id="result">RUNNING</pre>
+<script>
+const result=document.getElementById("result");
+function verify(condition,message){
+  if(!condition)throw new Error(message);
+}
+async function checkWidth(width){
+  const frame=document.createElement("iframe");
+  frame.width=width;
+  frame.height=850;
+  frame.src="./index.html";
+  const loaded=new Promise(resolve=>frame.onload=resolve);
+  document.body.append(frame);
+  await loaded;
+  const w=frame.contentWindow,d=w.document;
+  const $=s=>d.querySelector(s);
+  await d.fonts.ready;
+  w.resetQuizScores();
+  const mobile=width<=640;
+  verify(!!$(".nav-tabs .level-switcher")===mobile,"class picker position");
+  verify($("#home-today-lessons").children.length>0,"lessons missing");
+  const nav=d.querySelectorAll(".nav-btn");
+  verify(nav.length===9,"nav count");
+  for(const button of nav){
+    if(mobile)$("#mobile-nav-btn").click();
+    verify(button.offsetWidth>0,"hidden menu button");
+    button.click();
+    const panel=$("#view-"+button.dataset.view);
+    verify(panel.offsetWidth>0 && d.querySelectorAll(".view-panel.active").length===1,button.dataset.view);
+    verify(d.documentElement.scrollWidth<=w.innerWidth && panel.scrollWidth<=panel.clientWidth+1,
+      width+" overflow in "+button.dataset.view+" "+panel.scrollWidth+"/"+panel.clientWidth);
+    if(button.dataset.view==="exams"){
+      verify(!$("#exams-grid details[open]"),"papers expanded");
+      $("#exams-grid summary").click();
+      verify($("#exams-grid details[open] h4").textContent.startsWith("Biology ·"),"paper titles");
+    }
+    if(button.dataset.view==="quiz"){
+      verify(d.querySelectorAll(".quiz-option").length===4,"quiz options");
+      $(".quiz-option").click();
+      verify($(".quiz-option.selected-correct"),"quiz scoring");
+    }
+  }
+  frame.remove();
+}
+(async()=>{
+  try{
+    for(const width of [390,1366])await checkWidth(width);
+    result.textContent="PASSED";
+  }catch(error){result.textContent="FAILED "+error.stack;}
+})();
+</script>

@@ -1,7 +1,7 @@
 name: EduScope regression tests
 on:
   push:
-    paths: ['index.html', 'episodes.json', 'sync_videos.py', 'test_sync_videos.py', 'test_site.cjs', '.github/workflows/test-site.yml']
+    paths: ['index.html', 'episodes.json', 'sync_videos.py', 'test_sync_videos.py', 'test_site.cjs', '.github/test_browser.html', '.github/workflows/test-site.yml']
   pull_request:
   workflow_dispatch:
 permissions:
@@ -16,3 +16,13 @@ jobs:
           persist-credentials: false
       - run: python3 -m unittest -v test_sync_videos
       - run: node --test test_site.cjs
+      - name: Exercise all nine sections in Chrome
+        run: |
+          cp .github/test_browser.html test_browser.html
+          python3 -m http.server 8100 --bind 127.0.0.1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          curl -fsS --retry 5 --retry-connrefused http://127.0.0.1:8100/videos.json >/dev/null
+          google-chrome --headless --no-sandbox --disable-gpu --user-data-dir="$RUNNER_TEMP/chrome" --virtual-time-budget=10000 --dump-dom http://127.0.0.1:8100/test_browser.html > "$RUNNER_TEMP/result.html"
+          cat "$RUNNER_TEMP/result.html"
+          grep -q '<pre id="result">PASSED</pre>' "$RUNNER_TEMP/result.html"

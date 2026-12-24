@@ -5,7 +5,7 @@ from pathlib import Path
 from collections import defaultdict
 ROOT=Path(__file__).resolve().parent
 CHANNEL="UC2NG5EOpzBRFZLqI-48zQ7Q"
-FEED="https://www.youtube.com/feeds/videos.xml?channel_id="+CHANNEL
+FEED="https://www.youtube.com/xml/feeds/videos.xml?channel_id="+CHANNEL
 PROMO="QC1cP4DqY2U"
 N={"a":"http://www.w3.org/2005/Atom","yt":"http://www.youtube.com/xml/schemas/2015","m":"http://search.yahoo.com/mrss/"}
 ID=re.compile(r"^[\w-]{11}$",re.ASCII)

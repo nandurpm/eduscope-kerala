@@ -17,6 +17,7 @@ class Tests(unittest.TestCase):
  def test_exact_id(self):self.assertEqual(match(rec('ES27-001 | hello'),REG,NOW),'ES27-001')
  def test_description_marker(self):self.assertEqual(match(rec('unknown','Episode ID: ES27-002'),REG,NOW),'ES27-002')
  def test_title(self):self.assertEqual(match(rec(),REG,NOW),'ES27-001')
+ def test_bilingual_exact_pair(self):self.assertEqual(match(rec('ഡിസൈൻ ഫാക്ടറി (Design Factory) | Class 10 ICT'),REG,NOW),'ES27-002')
  def test_no_fuzzy(self):self.assertIsNone(match(rec('A commentary on Arithmetic Sequences'),REG,NOW))
  def test_future_slot(self):self.assertIsNone(match(rec('ES27-P001'),REG,NOW))
  def test_multiple_ids(self):self.assertIsNone(match(rec('ES27-001 ES27-002'),REG,NOW))

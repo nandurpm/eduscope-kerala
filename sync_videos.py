@@ -54,7 +54,10 @@ def match(record,reg,now):
     hits=[]
     for r in reg:
         if r['id'].startswith('ES27-P') or slot(r)>now:continue
-        for alias in (r['title'],r['englishTitle']):
+        titles=(r['title'],r['englishTitle'])
+        aliases=[*titles]
+        if all(titles): aliases.extend((f'{titles[0]} ({titles[1]})',f'{titles[1]} ({titles[0]})'))
+        for alias in aliases:
             if len(norm(alias))>=5 and norm(alias) in parts:
                 hits.append(r['id']);break
     return hits[0] if len(hits)==1 else None

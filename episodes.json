@@ -1,0 +1,1226 @@
+[
+  {
+    "id": "ES27-001",
+    "date": "2026-12-24",
+    "time": "17:00",
+    "subject": "Mathematics",
+    "title": "സമാന്തരശ്രേണികൾ",
+    "englishTitle": "Arithmetic Sequences"
+  },
+  {
+    "id": "ES27-002",
+    "date": "2026-12-24",
+    "time": "20:00",
+    "subject": "ICT",
+    "title": "ഡിസൈൻ ഫാക്ടറി",
+    "englishTitle": "Design Factory"
+  },
+  {
+    "id": "ES27-003",
+    "date": "2026-12-25",
+    "time": "17:00",
+    "subject": "Social Science I",
+    "title": "മാനവികത",
+    "englishTitle": "Humanism"
+  },
+  {
+    "id": "ES27-004",
+    "date": "2026-12-25",
+    "time": "20:00",
+    "subject": "Social Science II",
+    "title": "ദിനാന്തരീക്ഷസ്ഥിതിയും കാലാവസ്ഥയും",
+    "englishTitle": "Weather and Climate"
+  },
+  {
+    "id": "ES27-005",
+    "date": "2026-12-26",
+    "time": "17:00",
+    "subject": "Chemistry",
+    "title": "ഓർഗാനിക് സംയുക്തങ്ങളുടെ നാമകരണവും ഐസോമെറിസവും",
+    "englishTitle": "Nomenclature and Isomerism of Organic Compounds"
+  },
+  {
+    "id": "ES27-006",
+    "date": "2026-12-26",
+    "time": "20:00",
+    "subject": "Physics",
+    "title": "ശബ്ദതരംഗങ്ങൾ",
+    "englishTitle": "Sound Waves"
+  },
+  {
+    "id": "ES27-007",
+    "date": "2026-12-27",
+    "time": "9:00",
+    "subject": "Biology",
+    "title": "ജീവന്റെ ജനിതകം",
+    "englishTitle": "Genetics of Life"
+  },
+  {
+    "id": "ES27-008",
+    "date": "2026-12-27",
+    "time": "20:00",
+    "subject": "English",
+    "title": "Trials and Triumphs",
+    "englishTitle": "Trials and Triumphs"
+  },
+  {
+    "id": "ES27-009",
+    "date": "2026-12-28",
+    "time": "17:00",
+    "subject": "Hindi",
+    "title": "इकाई 1",
+    "englishTitle": "Unit 1"
+  },
+  {
+    "id": "ES27-010",
+    "date": "2026-12-28",
+    "time": "20:00",
+    "subject": "Malayalam AT",
+    "title": "ഭാഷ പൂത്തും സംസ്കാരം തളിർത്തും",
+    "englishTitle": "Language Blossoms and Culture Flourishes"
+  },
+  {
+    "id": "ES27-011",
+    "date": "2026-12-29",
+    "time": "17:00",
+    "subject": "Malayalam BT",
+    "title": "അരങ്ങും പൊരുളും",
+    "englishTitle": "Stage and Meaning"
+  },
+  {
+    "id": "ES27-012",
+    "date": "2026-12-29",
+    "time": "20:00",
+    "subject": "Mathematics",
+    "title": "വൃത്തങ്ങളും കോണുകളും",
+    "englishTitle": "Circles and Angles"
+  },
+  {
+    "id": "ES27-013",
+    "date": "2026-12-30",
+    "time": "17:00",
+    "subject": "ICT",
+    "title": "പത്രത്താളൊരുക്കാം",
+    "englishTitle": "Preparing a Newspaper Page"
+  },
+  {
+    "id": "ES27-014",
+    "date": "2026-12-30",
+    "time": "20:00",
+    "subject": "Social Science I",
+    "title": "സ്വാതന്ത്ര്യം സമത്വം സാഹോദര്യം",
+    "englishTitle": "Liberty, Equality, Fraternity"
+  },
+  {
+    "id": "ES27-015",
+    "date": "2026-12-31",
+    "time": "17:00",
+    "subject": "Social Science II",
+    "title": "കാലാവസ്ഥാമേഖലകളും കാലാവസ്ഥാമാറ്റവും",
+    "englishTitle": "Climate Zones and Climate Change"
+  },
+  {
+    "id": "ES27-016",
+    "date": "2026-12-31",
+    "time": "20:00",
+    "subject": "Mathematics",
+    "title": "സമാന്തരശ്രേണിയും ബീജഗണിതവും",
+    "englishTitle": "Arithmetic Sequences and Algebra"
+  },
+  {
+    "id": "ES27-017",
+    "date": "2027-01-01",
+    "time": "17:00",
+    "subject": "ICT",
+    "title": "കമ്പ്യൂട്ടർഭാഷ",
+    "englishTitle": "Computer Language"
+  },
+  {
+    "id": "ES27-018",
+    "date": "2027-01-01",
+    "time": "20:00",
+    "subject": "Chemistry",
+    "title": "ഓർഗാനിക് സംയുക്തങ്ങളുടെ രാസപ്രവർത്തനങ്ങൾ",
+    "englishTitle": "Reactions of Organic Compounds"
+  },
+  {
+    "id": "ES27-019",
+    "date": "2027-01-02",
+    "time": "17:00",
+    "subject": "Physics",
+    "title": "ലെൻസുകൾ",
+    "englishTitle": "Lenses"
+  },
+  {
+    "id": "ES27-020",
+    "date": "2027-01-02",
+    "time": "20:00",
+    "subject": "Biology",
+    "title": "പരിണാമത്തിന്റെ വഴികൾ",
+    "englishTitle": "Paths of Evolution"
+  },
+  {
+    "id": "ES27-021",
+    "date": "2027-01-03",
+    "time": "9:00",
+    "subject": "Hindi",
+    "title": "इकाई 2",
+    "englishTitle": "Unit 2"
+  },
+  {
+    "id": "ES27-022",
+    "date": "2027-01-03",
+    "time": "20:00",
+    "subject": "Malayalam AT",
+    "title": "ഉള്ളിലാണെപ്പോഴും ഉണ്മതാനെന്നപോൽ",
+    "englishTitle": "Truth Within"
+  },
+  {
+    "id": "ES27-023",
+    "date": "2027-01-04",
+    "time": "17:00",
+    "subject": "ICT",
+    "title": "സൈബർ പ്രപഞ്ചം",
+    "englishTitle": "Cyber World"
+  },
+  {
+    "id": "ES27-024",
+    "date": "2027-01-04",
+    "time": "20:00",
+    "subject": "English",
+    "title": "Paths to Progress",
+    "englishTitle": "Paths to Progress"
+  },
+  {
+    "id": "ES27-025",
+    "date": "2027-01-05",
+    "time": "17:00",
+    "subject": "Mathematics",
+    "title": "സാധ്യതകളുടെ ഗണിതം",
+    "englishTitle": "Mathematics of Chance"
+  },
+  {
+    "id": "ES27-026",
+    "date": "2027-01-05",
+    "time": "20:00",
+    "subject": "Social Science I",
+    "title": "സാമൂഹികവിശകലനം: സമൂഹശാസ്ത്രസങ്കല്പത്തിലൂടെ",
+    "englishTitle": "Social Analysis: Through Sociological Imagination"
+  },
+  {
+    "id": "ES27-027",
+    "date": "2027-01-06",
+    "time": "17:00",
+    "subject": "Social Science II",
+    "title": "മഴക്കാടുകളിൽ നിന്നും മഞ്ഞുരുകാത്ത നാട്ടിലേക്ക്",
+    "englishTitle": "From the Rainy Forests to the Land of Permafrost"
+  },
+  {
+    "id": "ES27-028",
+    "date": "2027-01-06",
+    "time": "20:00",
+    "subject": "ICT",
+    "title": "വെബ്പേജ് സ്റ്റൈലാക്കാം",
+    "englishTitle": "Style the Web Page"
+  },
+  {
+    "id": "ES27-029",
+    "date": "2027-01-07",
+    "time": "17:00",
+    "subject": "Mathematics",
+    "title": "രണ്ടാംകൃതി സമവാക്യങ്ങൾ",
+    "englishTitle": "Quadratic Equations"
+  },
+  {
+    "id": "ES27-030",
+    "date": "2027-01-07",
+    "time": "20:00",
+    "subject": "Chemistry",
+    "title": "പീരിയോഡിക് ടേബിളും ഇലക്ട്രോൺ വിന്യാസവും",
+    "englishTitle": "Periodic Table and Electron Configuration"
+  },
+  {
+    "id": "ES27-031",
+    "date": "2027-01-08",
+    "time": "17:00",
+    "subject": "Physics",
+    "title": "കാഴ്ചയും വർണ്ണങ്ങളുടെ ലോകവും",
+    "englishTitle": "Vision and World of Colours"
+  },
+  {
+    "id": "ES27-032",
+    "date": "2027-01-08",
+    "time": "20:00",
+    "subject": "Social Science I",
+    "title": "സമ്പത്തും ലോകവും",
+    "englishTitle": "Wealth and the World"
+  },
+  {
+    "id": "ES27-033",
+    "date": "2027-01-09",
+    "time": "17:00",
+    "subject": "ICT",
+    "title": "റോബോട്ടുകളുടെ ലോകം",
+    "englishTitle": "World of Robots"
+  },
+  {
+    "id": "ES27-034",
+    "date": "2027-01-09",
+    "time": "20:00",
+    "subject": "Biology",
+    "title": "സംവേദനങ്ങൾക്കുപിന്നിൽ",
+    "englishTitle": "Behind Sensations"
+  },
+  {
+    "id": "ES27-035",
+    "date": "2027-01-10",
+    "time": "9:00",
+    "subject": "Mathematics",
+    "title": "ത്രികോണമിതി",
+    "englishTitle": "Trigonometry"
+  },
+  {
+    "id": "ES27-036",
+    "date": "2027-01-10",
+    "time": "20:00",
+    "subject": "Social Science II",
+    "title": "ഉപഭോക്താവ്: അവകാശങ്ങളും സംരക്ഷണവും",
+    "englishTitle": "Consumer: Rights and Protection"
+  },
+  {
+    "id": "ES27-037",
+    "date": "2027-01-11",
+    "time": "17:00",
+    "subject": "Hindi",
+    "title": "इकाई 3",
+    "englishTitle": "Unit 3"
+  },
+  {
+    "id": "ES27-038",
+    "date": "2027-01-11",
+    "time": "20:00",
+    "subject": "Malayalam AT",
+    "title": "വിസ്തൃതലോകവിതാനത്തിൽ",
+    "englishTitle": "In the Vast World"
+  },
+  {
+    "id": "ES27-039",
+    "date": "2027-01-12",
+    "time": "17:00",
+    "subject": "Malayalam BT",
+    "title": "ഏകോദരസോദരർ നാം",
+    "englishTitle": "We Are Brothers of One Womb"
+  },
+  {
+    "id": "ES27-040",
+    "date": "2027-01-12",
+    "time": "20:00",
+    "subject": "ICT",
+    "title": "ശാസ്ത്രപഠനം കമ്പ്യൂട്ടറിലൂടെ",
+    "englishTitle": "Learning Science through Computers"
+  },
+  {
+    "id": "ES27-041",
+    "date": "2027-01-13",
+    "time": "17:00",
+    "subject": "English",
+    "title": "The Trumpets of Change",
+    "englishTitle": "The Trumpets of Change"
+  },
+  {
+    "id": "ES27-042",
+    "date": "2027-01-13",
+    "time": "20:00",
+    "subject": "Mathematics",
+    "title": "സൂചകസംഖ്യകൾ",
+    "englishTitle": "Coordinates"
+  },
+  {
+    "id": "ES27-043",
+    "date": "2027-01-14",
+    "time": "17:00",
+    "subject": "Social Science I",
+    "title": "പൊതുജനാഭിപ്രായം ജനാധിപത്യത്തിൽ",
+    "englishTitle": "Public Opinion in Democracy"
+  },
+  {
+    "id": "ES27-044",
+    "date": "2027-01-14",
+    "time": "20:00",
+    "subject": "Chemistry",
+    "title": "വാതകനിയമങ്ങളും മോൾ സങ്കല്പനവും",
+    "englishTitle": "Gas Laws and Mole Concept"
+  },
+  {
+    "id": "ES27-045",
+    "date": "2027-01-15",
+    "time": "17:00",
+    "subject": "Physics",
+    "title": "വൈദ്യുതിയുടെ കാന്തികഫലം",
+    "englishTitle": "Magnetic Effect of Electricity"
+  },
+  {
+    "id": "ES27-046",
+    "date": "2027-01-15",
+    "time": "20:00",
+    "subject": "ICT",
+    "title": "ചിത്രങ്ങൾക്ക് ജീവൻ പകരാം",
+    "englishTitle": "Bring Pictures to Life"
+  },
+  {
+    "id": "ES27-047",
+    "date": "2027-01-16",
+    "time": "17:00",
+    "subject": "Mathematics",
+    "title": "തൊടുവരകൾ",
+    "englishTitle": "Tangents"
+  },
+  {
+    "id": "ES27-048",
+    "date": "2027-01-16",
+    "time": "20:00",
+    "subject": "Social Science II",
+    "title": "പണവും സമ്പദ്‍വ്യവസ്ഥയും",
+    "englishTitle": "Money and the Economy"
+  },
+  {
+    "id": "ES27-049",
+    "date": "2027-01-17",
+    "time": "9:00",
+    "subject": "Biology",
+    "title": "ജീവികളിലെ രാസസംവേദനം",
+    "englishTitle": "Chemoreception in Organisms"
+  },
+  {
+    "id": "ES27-050",
+    "date": "2027-01-17",
+    "time": "20:00",
+    "subject": "Malayalam AT",
+    "title": "പിറന്ന നാടിൻ പെരുമയിൽ",
+    "englishTitle": "The Pride of the Homeland"
+  },
+  {
+    "id": "ES27-051",
+    "date": "2027-01-18",
+    "time": "17:00",
+    "subject": "Social Science I",
+    "title": "സ്വാതന്ത്ര്യത്തിനായുള്ള ബഹുജനമുന്നേറ്റം",
+    "englishTitle": "Mass Movement for Freedom"
+  },
+  {
+    "id": "ES27-052",
+    "date": "2027-01-18",
+    "time": "20:00",
+    "subject": "Hindi",
+    "title": "इकाई 4",
+    "englishTitle": "Unit 4"
+  },
+  {
+    "id": "ES27-053",
+    "date": "2027-01-19",
+    "time": "17:00",
+    "subject": "ICT",
+    "title": "വിവരസംഭരണിയിലേക്ക്",
+    "englishTitle": "Into the Database"
+  },
+  {
+    "id": "ES27-054",
+    "date": "2027-01-19",
+    "time": "20:00",
+    "subject": "Mathematics",
+    "title": "ബഹുപദങ്ങളും സമവാക്യങ്ങളും",
+    "englishTitle": "Polynomials and Equations"
+  },
+  {
+    "id": "ES27-055",
+    "date": "2027-01-20",
+    "time": "17:00",
+    "subject": "Chemistry",
+    "title": "വൈദ്യുതരസതന്ത്രം",
+    "englishTitle": "Electrochemistry"
+  },
+  {
+    "id": "ES27-056",
+    "date": "2027-01-20",
+    "time": "20:00",
+    "subject": "Physics",
+    "title": "വൈദ്യുതോർജം: ഉപഭോഗവും സംരക്ഷണവും",
+    "englishTitle": "Electrical Energy: Consumption and Conservation"
+  },
+  {
+    "id": "ES27-057",
+    "date": "2027-01-21",
+    "time": "17:00",
+    "subject": "Social Science II",
+    "title": "മാറുന്ന ഭൂമി",
+    "englishTitle": "Changing Earth"
+  },
+  {
+    "id": "ES27-058",
+    "date": "2027-01-21",
+    "time": "20:00",
+    "subject": "English",
+    "title": "Woodland Whispers",
+    "englishTitle": "Woodland Whispers"
+  },
+  {
+    "id": "ES27-059",
+    "date": "2027-01-22",
+    "time": "17:00",
+    "subject": "ICT",
+    "title": "സോഫ്റ്റ്‌വെയറും സ്വാതന്ത്ര്യവും",
+    "englishTitle": "Software and Freedom"
+  },
+  {
+    "id": "ES27-060",
+    "date": "2027-01-22",
+    "time": "20:00",
+    "subject": "Mathematics",
+    "title": "വൃത്തങ്ങളും വരകളും",
+    "englishTitle": "Circles and Lines"
+  },
+  {
+    "id": "ES27-061",
+    "date": "2027-01-23",
+    "time": "17:00",
+    "subject": "Social Science I",
+    "title": "സ്വതന്ത്ര ഇന്ത്യയുടെ വർത്തമാനം",
+    "englishTitle": "Glimpses of Free India"
+  },
+  {
+    "id": "ES27-062",
+    "date": "2027-01-23",
+    "time": "20:00",
+    "subject": "Biology",
+    "title": "പ്രതിരോധവും ആരോഗ്യസംരക്ഷണവും",
+    "englishTitle": "Immunity and Healthcare"
+  },
+  {
+    "id": "ES27-063",
+    "date": "2027-01-24",
+    "time": "9:00",
+    "subject": "Malayalam AT",
+    "title": "ഉലകിന്നുയിരാം ഉണർവുകൾ",
+    "englishTitle": "Awakenings that Give Life"
+  },
+  {
+    "id": "ES27-064",
+    "date": "2027-01-24",
+    "time": "20:00",
+    "subject": "Malayalam BT",
+    "title": "അറിവിന്നറിവായ് നിറവായ്",
+    "englishTitle": "Knowledge for Knowledge"
+  },
+  {
+    "id": "ES27-065",
+    "date": "2027-01-25",
+    "time": "17:00",
+    "subject": "Mathematics",
+    "title": "ജ്യാമിതിയും ബീജഗണിതവും",
+    "englishTitle": "Geometry and Algebra"
+  },
+  {
+    "id": "ES27-066",
+    "date": "2027-01-25",
+    "time": "20:00",
+    "subject": "Chemistry",
+    "title": "ലോഹങ്ങൾ",
+    "englishTitle": "Metals"
+  },
+  {
+    "id": "ES27-067",
+    "date": "2027-01-26",
+    "time": "17:00",
+    "subject": "Physics",
+    "title": "വൈദ്യുതകാന്തികപ്രേരണം നിത്യജീവിതത്തിൽ",
+    "englishTitle": "Electromagnetic Induction in Daily Life"
+  },
+  {
+    "id": "ES27-068",
+    "date": "2027-01-26",
+    "time": "20:00",
+    "subject": "Hindi",
+    "title": "इकाई 5",
+    "englishTitle": "Unit 5"
+  },
+  {
+    "id": "ES27-069",
+    "date": "2027-01-27",
+    "time": "17:00",
+    "subject": "Social Science I",
+    "title": "ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം",
+    "englishTitle": "Democracy: An Indian Experience"
+  },
+  {
+    "id": "ES27-070",
+    "date": "2027-01-27",
+    "time": "20:00",
+    "subject": "Social Science II",
+    "title": "ഇന്ത്യൻ സമ്പദ്‍വ്യവസ്ഥ വളർച്ചയും പരിവർത്തനവും",
+    "englishTitle": "Indian Economy: Growth and Transformation"
+  },
+  {
+    "id": "ES27-071",
+    "date": "2027-01-28",
+    "time": "17:00",
+    "subject": "Mathematics",
+    "title": "ഘനരൂപങ്ങൾ",
+    "englishTitle": "Solids"
+  },
+  {
+    "id": "ES27-072",
+    "date": "2027-01-28",
+    "time": "20:00",
+    "subject": "English",
+    "title": "Songs of the Self",
+    "englishTitle": "Songs of the Self"
+  },
+  {
+    "id": "ES27-073",
+    "date": "2027-01-29",
+    "time": "17:00",
+    "subject": "Biology",
+    "title": "ജീവശാസ്ത്രവും സാങ്കേതികവിദ്യയും",
+    "englishTitle": "Biology and Technology"
+  },
+  {
+    "id": "ES27-074",
+    "date": "2027-01-29",
+    "time": "20:00",
+    "subject": "Chemistry",
+    "title": "വ്യാവസായിക പ്രാധാന്യമുള്ള ചില സംയുക്തങ്ങൾ",
+    "englishTitle": "Some Compounds of Industrial Importance"
+  },
+  {
+    "id": "ES27-075",
+    "date": "2027-01-30",
+    "time": "17:00",
+    "subject": "Mathematics",
+    "title": "സ്ഥിതിവിവരക്കണക്ക്",
+    "englishTitle": "Statistics"
+  },
+  {
+    "id": "ES27-076",
+    "date": "2027-01-30",
+    "time": "20:00",
+    "subject": "Physics",
+    "title": "യാന്ത്രികലാഭം പ്രയോഗത്തിൽ",
+    "englishTitle": "Mechanical Advantage in Practice"
+  },
+  {
+    "id": "ES27-077",
+    "date": "2027-01-31",
+    "time": "9:00",
+    "subject": "Social Science I",
+    "title": "ഇന്ത്യൻ സാമൂഹികവ്യവസ്ഥയെ അറിയാം",
+    "englishTitle": "Understanding the Indian Social System"
+  },
+  {
+    "id": "ES27-078",
+    "date": "2027-01-31",
+    "time": "20:00",
+    "subject": "Social Science II",
+    "title": "സുസ്ഥിരതയിലേക്ക്",
+    "englishTitle": "Towards Sustainability"
+  },
+  {
+    "id": "ES27-P001",
+    "date": "2027-02-01",
+    "time": "17:00",
+    "subject": "Malayalam AT",
+    "title": "Malayalam AT • 2026 SCERT model A",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P002",
+    "date": "2027-02-01",
+    "time": "20:00",
+    "subject": "Malayalam AT",
+    "title": "Malayalam AT • 2026 SCERT model B",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P003",
+    "date": "2027-02-02",
+    "time": "17:00",
+    "subject": "Malayalam AT",
+    "title": "Malayalam AT • 2026 SCERT model C",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P004",
+    "date": "2027-02-02",
+    "time": "20:00",
+    "subject": "Malayalam BT",
+    "title": "Malayalam BT • 2026 SCERT model A",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P005",
+    "date": "2027-02-03",
+    "time": "17:00",
+    "subject": "Malayalam BT",
+    "title": "Malayalam BT • 2026 SCERT model B",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P006",
+    "date": "2027-02-03",
+    "time": "20:00",
+    "subject": "Malayalam BT",
+    "title": "Malayalam BT • 2026 SCERT model C",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P007",
+    "date": "2027-02-04",
+    "time": "17:00",
+    "subject": "Hindi",
+    "title": "Hindi • 2026 SCERT model A",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P008",
+    "date": "2027-02-04",
+    "time": "20:00",
+    "subject": "Hindi",
+    "title": "Hindi • 2026 SCERT model B",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P009",
+    "date": "2027-02-05",
+    "time": "17:00",
+    "subject": "Hindi",
+    "title": "Hindi • 2026 SCERT model C",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P010",
+    "date": "2027-02-05",
+    "time": "20:00",
+    "subject": "Chemistry",
+    "title": "Chemistry • 2026 SCERT model A",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P011",
+    "date": "2027-02-06",
+    "time": "17:00",
+    "subject": "Chemistry",
+    "title": "Chemistry • 2026 SCERT model B",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P012",
+    "date": "2027-02-06",
+    "time": "20:00",
+    "subject": "Chemistry",
+    "title": "Chemistry • 2026 SCERT model C",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P013",
+    "date": "2027-02-07",
+    "time": "9:00",
+    "subject": "Physics",
+    "title": "Physics • 2026 SCERT model A",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P014",
+    "date": "2027-02-07",
+    "time": "20:00",
+    "subject": "Physics",
+    "title": "Physics • 2026 SCERT model B",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P015",
+    "date": "2027-02-08",
+    "time": "17:00",
+    "subject": "Physics",
+    "title": "Physics • 2026 SCERT model C",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P016",
+    "date": "2027-02-08",
+    "time": "20:00",
+    "subject": "English",
+    "title": "English • 2026 SCERT model A",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P017",
+    "date": "2027-02-09",
+    "time": "17:00",
+    "subject": "English",
+    "title": "English • 2026 SCERT model B",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P018",
+    "date": "2027-02-09",
+    "time": "20:00",
+    "subject": "English",
+    "title": "English • 2026 SCERT model C",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P019",
+    "date": "2027-02-10",
+    "time": "17:00",
+    "subject": "Biology",
+    "title": "Biology • 2026 SCERT model A",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P020",
+    "date": "2027-02-10",
+    "time": "20:00",
+    "subject": "Biology",
+    "title": "Biology • 2026 SCERT model B",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P021",
+    "date": "2027-02-11",
+    "time": "17:00",
+    "subject": "Biology",
+    "title": "Biology • 2026 SCERT model C",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P022",
+    "date": "2027-02-11",
+    "time": "20:00",
+    "subject": "Social Science",
+    "title": "Social Science • 2026 SCERT model A",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P023",
+    "date": "2027-02-12",
+    "time": "17:00",
+    "subject": "Social Science",
+    "title": "Social Science • 2026 SCERT model B",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P024",
+    "date": "2027-02-12",
+    "time": "20:00",
+    "subject": "Social Science",
+    "title": "Social Science • 2026 SCERT model C",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P025",
+    "date": "2027-02-13",
+    "time": "17:00",
+    "subject": "Mathematics",
+    "title": "Mathematics • 2026 SCERT model A",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P026",
+    "date": "2027-02-13",
+    "time": "20:00",
+    "subject": "Mathematics",
+    "title": "Mathematics • 2026 SCERT model B",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P027",
+    "date": "2027-02-14",
+    "time": "9:00",
+    "subject": "Mathematics",
+    "title": "Mathematics • 2026 SCERT model C",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P028",
+    "date": "2027-02-14",
+    "time": "20:00",
+    "subject": "Malayalam AT",
+    "title": "Malayalam I • 2026 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P029",
+    "date": "2027-02-15",
+    "time": "17:00",
+    "subject": "Malayalam BT",
+    "title": "Malayalam II • 2026 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P030",
+    "date": "2027-02-15",
+    "time": "20:00",
+    "subject": "Hindi",
+    "title": "Hindi • 2026 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P031",
+    "date": "2027-02-16",
+    "time": "17:00",
+    "subject": "Chemistry",
+    "title": "Chemistry • 2026 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P032",
+    "date": "2027-02-16",
+    "time": "20:00",
+    "subject": "Physics",
+    "title": "Physics • 2026 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P033",
+    "date": "2027-02-17",
+    "time": "17:00",
+    "subject": "English",
+    "title": "English • 2026 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P034",
+    "date": "2027-02-17",
+    "time": "20:00",
+    "subject": "Biology",
+    "title": "Biology • 2026 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P035",
+    "date": "2027-02-18",
+    "time": "17:00",
+    "subject": "Social Science",
+    "title": "Social Science • 2026 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P036",
+    "date": "2027-02-18",
+    "time": "20:00",
+    "subject": "Mathematics",
+    "title": "Mathematics • 2026 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P037",
+    "date": "2027-02-19",
+    "time": "17:00",
+    "subject": "Additional Hindi",
+    "title": "Additional Hindi • 2026 SCERT model 1",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P038",
+    "date": "2027-02-19",
+    "time": "20:00",
+    "subject": "Additional Hindi",
+    "title": "Additional Hindi • 2026 SCERT model 2",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P039",
+    "date": "2027-02-20",
+    "time": "17:00",
+    "subject": "Additional Hindi",
+    "title": "Additional Hindi • 2026 SCERT model 3",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P040",
+    "date": "2027-02-20",
+    "time": "20:00",
+    "subject": "Malayalam AT",
+    "title": "Malayalam I • 2025 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P041",
+    "date": "2027-02-21",
+    "time": "9:00",
+    "subject": "Malayalam AT",
+    "title": "Malayalam I • 2024 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P042",
+    "date": "2027-02-21",
+    "time": "20:00",
+    "subject": "Malayalam AT",
+    "title": "Malayalam I • 2023 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P043",
+    "date": "2027-02-22",
+    "time": "17:00",
+    "subject": "Malayalam AT",
+    "title": "Malayalam I • 2022 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P044",
+    "date": "2027-02-22",
+    "time": "20:00",
+    "subject": "Malayalam BT",
+    "title": "Malayalam II • 2025 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P045",
+    "date": "2027-02-23",
+    "time": "17:00",
+    "subject": "Malayalam BT",
+    "title": "Malayalam II • 2024 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P046",
+    "date": "2027-02-23",
+    "time": "20:00",
+    "subject": "Malayalam BT",
+    "title": "Malayalam II • 2023 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P047",
+    "date": "2027-02-24",
+    "time": "17:00",
+    "subject": "Malayalam BT",
+    "title": "Malayalam II • 2022 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P048",
+    "date": "2027-02-24",
+    "time": "20:00",
+    "subject": "Hindi",
+    "title": "Hindi • 2025 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P049",
+    "date": "2027-02-25",
+    "time": "17:00",
+    "subject": "Hindi",
+    "title": "Hindi • 2024 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P050",
+    "date": "2027-02-25",
+    "time": "20:00",
+    "subject": "Hindi",
+    "title": "Hindi • 2023 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P051",
+    "date": "2027-02-26",
+    "time": "17:00",
+    "subject": "Hindi",
+    "title": "Hindi • 2022 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P052",
+    "date": "2027-02-26",
+    "time": "20:00",
+    "subject": "Chemistry",
+    "title": "Chemistry • 2025 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P053",
+    "date": "2027-02-27",
+    "time": "17:00",
+    "subject": "Chemistry",
+    "title": "Chemistry • 2024 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P054",
+    "date": "2027-02-27",
+    "time": "20:00",
+    "subject": "Chemistry",
+    "title": "Chemistry • 2023 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P055",
+    "date": "2027-02-28",
+    "time": "9:00",
+    "subject": "Chemistry",
+    "title": "Chemistry • 2022 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P056",
+    "date": "2027-02-28",
+    "time": "20:00",
+    "subject": "Physics",
+    "title": "Physics • 2025 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P057",
+    "date": "2027-03-01",
+    "time": "17:00",
+    "subject": "Physics",
+    "title": "Physics • 2024 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P058",
+    "date": "2027-03-01",
+    "time": "20:00",
+    "subject": "Physics",
+    "title": "Physics • 2023 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P059",
+    "date": "2027-03-02",
+    "time": "17:00",
+    "subject": "Physics",
+    "title": "Physics • 2022 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P060",
+    "date": "2027-03-02",
+    "time": "20:00",
+    "subject": "English",
+    "title": "English • 2025 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P061",
+    "date": "2027-03-03",
+    "time": "17:00",
+    "subject": "English",
+    "title": "English • 2024 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P062",
+    "date": "2027-03-03",
+    "time": "20:00",
+    "subject": "English",
+    "title": "English • 2023 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P063",
+    "date": "2027-03-04",
+    "time": "17:00",
+    "subject": "English",
+    "title": "English • 2022 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P064",
+    "date": "2027-03-04",
+    "time": "20:00",
+    "subject": "Biology",
+    "title": "Biology • 2025 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P065",
+    "date": "2027-03-05",
+    "time": "17:00",
+    "subject": "Biology",
+    "title": "Biology • 2024 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P066",
+    "date": "2027-03-05",
+    "time": "20:00",
+    "subject": "Biology",
+    "title": "Biology • 2023 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P067",
+    "date": "2027-03-06",
+    "time": "17:00",
+    "subject": "Biology",
+    "title": "Biology • 2022 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P068",
+    "date": "2027-03-06",
+    "time": "20:00",
+    "subject": "Social Science",
+    "title": "Social Science • 2025 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P069",
+    "date": "2027-03-07",
+    "time": "9:00",
+    "subject": "Social Science",
+    "title": "Social Science • 2024 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P070",
+    "date": "2027-03-07",
+    "time": "20:00",
+    "subject": "Social Science",
+    "title": "Social Science • 2023 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P071",
+    "date": "2027-03-08",
+    "time": "17:00",
+    "subject": "Social Science",
+    "title": "Social Science • 2022 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P072",
+    "date": "2027-03-08",
+    "time": "20:00",
+    "subject": "Mathematics",
+    "title": "Mathematics • 2025 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P073",
+    "date": "2027-03-09",
+    "time": "17:00",
+    "subject": "Mathematics",
+    "title": "Mathematics • 2024 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P074",
+    "date": "2027-03-09",
+    "time": "20:00",
+    "subject": "Mathematics",
+    "title": "Mathematics • 2023 Public examination",
+    "englishTitle": ""
+  },
+  {
+    "id": "ES27-P075",
+    "date": "2027-03-10",
+    "time": "17:00",
+    "subject": "Mathematics",
+    "title": "Mathematics • 2022 Public examination",
+    "englishTitle": ""
+  }
+]

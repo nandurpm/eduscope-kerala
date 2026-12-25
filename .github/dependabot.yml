@@ -1,0 +1,7 @@
+version: 2
+updates:
+  # No package manifests in this repo; only GitHub Actions versions to track.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"

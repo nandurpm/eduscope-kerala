@@ -1,0 +1,16 @@
+# Local preview / test artifacts
+test_browser.html
+__pycache__/
+*.py[cod]
+videos.json.tmp
+
+# Environment / secrets (none required today; keep it that way)
+.env
+.env.*
+!.env.example
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

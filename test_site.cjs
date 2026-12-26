@@ -150,3 +150,9 @@ test("Featured player auto-embeds channel uploads playlist",()=>{
   assert.ok(html.includes('data-edu-playlist="UU2NG5EOpzBRFZLqI-48zQ7Q"'));
   assert.ok(html.includes("embed/videoseries?list="));
 });
+
+test("Visual refresh layer present with dark-mode and sticky header",()=>{
+  assert.ok(html.includes("EduScope visual refresh"));
+  assert.ok(html.includes("prefers-color-scheme:dark"));
+  assert.ok(html.includes("position:sticky"));
+});

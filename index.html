@@ -1108,6 +1108,32 @@ body,.v2-global{background:var(--page-wash)}
  @keyframes edu-hero{from{background-position:0% 40%}to{background-position:100% 60%}}
  .status-card .kpi-value{animation:fadeSlide .5s ease-out backwards}
 }
+
+/* Dark-mode contrast fix 2026-12-26: later light rules above hardcoded white
+   card backgrounds after the first dark block, leaving light text on white.
+   This final layer re-darkens every such surface and lightens accent inks. */
+@media(prefers-color-scheme:dark){
+ :root{--secondary:#8fe0b0;--tertiary:#63d69a;--accent-blue:#8fc3f7;--error:#ffa79d;--warning:#ffd27a;--warning-soft:#3d2f10;--data-1:#2dd4bf;--data-2:#8fc3f7;--data-3:#63d69a;--data-4:#ffd27a;--data-context:#7d97a3}
+ body{color:var(--on-surface)}
+ a{color:#7dd3e8}
+ .panel,.panel-soft,.status-card,.video-tile,.edu-vcard,.edu-scard,.callout,.subject-card,.v2-promo,.v2-global-results,#exams-grid details,#home-today-lessons article{background:#10222e;color:var(--on-surface);border-color:var(--outline-variant)}
+ #view-home>.card-grid>.status-card{background:#10222e;border-color:var(--outline-variant);border-top:3px solid var(--accent,#2dd4bf)}
+ .edu-vmeta,.edu-smeta,.kpi-label,.kpi-caption{color:var(--on-surface-variant)}
+ .edu-vmeta h3,.kpi-value{color:var(--on-surface)}
+ .study-hero{background:linear-gradient(120deg,#0d3330,#2a2a18 55%,#123243);border-color:var(--outline-variant)}
+ .study-hero h2{color:#f2f8f5}
+ .study-hero p{color:#cfe3de}
+ .study-year{color:#5eead4}
+ .study-actions .btn-secondary{background:#10222e;color:#5eead4}
+ .v2-global-inner input,input,select,textarea{background:#0f2735;color:var(--on-surface);border-color:var(--outline-variant)}
+ #view-calendar thead{background:#122936}
+ th{background:var(--surface-container-low);color:var(--on-surface)}
+ .progress-track{background:#1d3d52}
+ .v2-tag{background:#123c3a;color:#a7e8dd}
+ .brand-tagline,.v2-textlink,#exams-grid summary{color:#5eead4}
+ .btn-secondary{color:#5eead4;border-color:#2dd4bf}
+ .chip{color:var(--on-primary-container)}
+}
 .skip-link{position:absolute;left:1rem;top:-4rem;z-index:50;background:#007a70;color:#fff;padding:.7rem 1rem;border-radius:0 0 .6rem .6rem;font-weight:700;transition:top .15s}.skip-link:focus{top:0;color:#fff}
 </style></head>
 <body>
@@ -1224,7 +1250,7 @@ body,.v2-global{background:var(--page-wash)}
             <h3 class="section-title">പ്രധാന വീഡിയോകൾ</h3>
             <span class="chip" data-status="ok">Featured Videos · YouTube</span>
           </div>
-          <p class="lede" style="font-size:0.9rem;">@EduScopeKerala ചാനലിലെ ഏറ്റവും പുതിയ പൂർണ്ണ പാഠ വീഡിയോകൾ. Thumbnail ക്ലിക്ക് ചെയ്താൽ ഇവിടെത്തന്നെ പ്ലേ ചെയ്യാം.</p>
+          <p class="lede" style="font-size:0.9rem;">@EduScopeKerala ചാനലിലെ ഏറ്റവും പുതിയ പൂർണ്ണ പാഠ വീഡിയോകൾ. Thumbnail ക്ലിക്ക് ചെയ്താൽ ഇവിടെത്തന്നെ പ്ലേ ചെയ്യാം. "Video unavailable" എന്ന് കാണിച്ചാൽ, ഓരോ കാർഡിലുമുള്ള "YouTube-ൽ കാണുക ↗" ലിങ്ക് ഉപയോഗിച്ച് YouTube-ൽ നേരിട്ട് കാണാം.</p>
           
           <div class="edu-auto reveal">
             <button type="button" class="edu-vthumb" data-edu-playlist="UU2NG5EOpzBRFZLqI-48zQ7Q" aria-label="Play latest EduScope Kerala uploads">

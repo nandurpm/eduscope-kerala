@@ -822,8 +822,8 @@ body{background:linear-gradient(180deg,#eaf7f2 0,#fbfdf9 340px,#fbfdf9 100%)}
 .study-hero{border-radius:26px;box-shadow:var(--shadow-lift);overflow:hidden;background:linear-gradient(120deg,#e6f7f1,#fff8e1 55%,#e3f1f3)}
 .study-hero h2{font-size:clamp(1.9rem,5vw,3rem);letter-spacing:-.02em}
 .btn{border-radius:999px;font-weight:700;min-height:44px;padding-inline:1.15rem}
-.btn-primary{background:linear-gradient(135deg,#009688,#007a70);box-shadow:0 6px 16px #007a7040}
-.btn-primary:hover{background:linear-gradient(135deg,#007a70,#005f57)}
+.btn-primary{background:linear-gradient(135deg,#00796b,#00695f);box-shadow:0 6px 16px #007a7040}
+.btn-primary:hover{background:linear-gradient(135deg,#00695f,#004d45)}
 .chip{border-radius:999px;font-weight:700}
 .kpi-value{font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.02em}
 .progress-track{height:12px;border-radius:999px;overflow:hidden;background:#e0efec}
@@ -1006,9 +1006,9 @@ License-Reference: /usr/share/common-licenses/GPL-3
 -->
 <style id="full-width-v21">
 html,body{width:100%;min-height:100%;margin:0} .header-inner,.nav-inner,.page-grid,.site-footer,.v2-global-inner,.v2-global-results{width:100%;max-width:none;box-sizing:border-box} .page-grid{min-height:calc(100dvh - 180px)}
-.video-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1rem}.video-tile{padding:1rem;border:1px solid var(--outline-variant);border-radius:14px;background:#fff;min-width:0}.video-tile .btn{margin:.25rem .25rem .25rem 0}.edu-video-frame{width:100%;aspect-ratio:16/9;display:block;border:0;border-radius:10px;background:#09172c}.edu-video-frame.is-short{max-width:420px;aspect-ratio:9/16;margin:auto}.edu-video-status{font-size:.9rem;color:#425b70;line-height:1.6}.edu-video-slot{margin-top:.8rem}.edu-player-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem}
+.video-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1rem}.video-tile{padding:1rem;border:1px solid var(--outline-variant);border-radius:14px;background:#fff;min-width:0}.video-tile .btn{margin:.25rem .25rem .25rem 0}.edu-video-frame{width:100%;aspect-ratio:16/9;display:block;border:0;border-radius:10px;background:#09172c}.edu-video-frame.is-short{max-width:420px;aspect-ratio:9/16;margin:auto}.edu-video-status{font-size:.9rem;color:var(--on-surface-variant);line-height:1.6}.edu-video-slot{margin-top:.8rem}.edu-player-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem}
 @media(min-width:1600px){.page-grid{padding:1.5rem 2rem}.header-inner,.nav-inner{padding-inline:1.4rem}} @media(max-width:640px){.page-grid{min-height:calc(100dvh - 160px)}.video-grid{grid-template-columns:1fr}.edu-video-frame{min-height:180px}}
-:root{--primary:#007466;--page-wash:#f6f9fa}
+@media(prefers-color-scheme:light){:root{--primary:#007466;--page-wash:#f6f9fa}}
 body,.v2-global{background:var(--page-wash)}
 .page-grid,.view-panel.active{align-content:start;gap:1rem}
 .nav-bar{position:sticky;top:0;z-index:10;box-shadow:0 3px 12px #163f4809}
@@ -1114,7 +1114,7 @@ body,.v2-global{background:var(--page-wash)}
    card backgrounds after the first dark block, leaving light text on white.
    This final layer re-darkens every such surface and lightens accent inks. */
 @media(prefers-color-scheme:dark){
- :root{--secondary:#8fe0b0;--tertiary:#63d69a;--accent-blue:#8fc3f7;--error:#ffa79d;--warning:#ffd27a;--warning-soft:#3d2f10;--data-1:#2dd4bf;--data-2:#8fc3f7;--data-3:#63d69a;--data-4:#ffd27a;--data-context:#7d97a3}
+ :root{--primary:#35c9b8;--primary-hover:#5eead4;--secondary:#8fe0b0;--tertiary:#63d69a;--accent-blue:#8fc3f7;--error:#ffa79d;--warning:#ffd27a;--warning-soft:#3d2f10;--data-1:#2dd4bf;--data-2:#8fc3f7;--data-3:#63d69a;--data-4:#ffd27a;--data-context:#7d97a3}
  body{color:var(--on-surface)}
  a{color:#7dd3e8}
  .panel,.panel-soft,.status-card,.video-tile,.edu-vcard,.edu-scard,.callout,.subject-card,.v2-promo,.v2-global-results,#exams-grid details,#home-today-lessons article{background:#10222e;color:var(--on-surface);border-color:var(--outline-variant)}
@@ -1133,7 +1133,12 @@ body,.v2-global{background:var(--page-wash)}
  .v2-tag{background:#123c3a;color:#a7e8dd}
  .brand-tagline,.v2-textlink,#exams-grid summary{color:#5eead4}
  .btn-secondary{color:#5eead4;border-color:#2dd4bf}
- .chip{color:var(--on-primary-container)}
+ .chip{background:var(--primary-container);color:var(--on-primary-container)}
+ .level-pill.active{background:#0b6e63;color:#fff;border-color:#0b6e63}
+ .chapter-tab.active{background:#0b6e63;color:#fff;border-color:#0b6e63}
+ ::placeholder{color:var(--on-surface-variant);opacity:1}
+ .nav-btn.active{color:#5eead4}
+ body,.v2-global{background:var(--page-wash)}
 }
 .skip-link{position:absolute;left:1rem;top:-4rem;z-index:50;background:#007a70;color:#fff;padding:.7rem 1rem;border-radius:0 0 .6rem .6rem;font-weight:700;transition:top .15s}.skip-link:focus{top:0;color:#fff}
 </style>

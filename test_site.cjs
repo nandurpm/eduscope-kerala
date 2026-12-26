@@ -192,3 +192,21 @@ test("Mobile layout layer stacks phone widths with 44px+ targets after dark fix"
   assert.ok(css.includes("@media(max-width:400px)"));
   for(const sel of [".site-header{position:static",".nav-btn{min-height:48px",".input-control,.select-control{width:100%;min-height:48px;font-size:1rem",".edu-shorts-row{grid-auto-columns:minmax(8.25rem,42vw)",".table-wrap{overflow-x:auto","table{min-width:35rem",".quiz-option{min-height:52px","env(safe-area-inset-bottom)"]) assert.ok(css.includes(sel),sel);
 });
+
+test("Contrast: light vars scoped to light mode, dark inks and active pills readable",()=>{
+  // Regression: an unconditional :root{--page-wash:#f6f9fa} in the later layer
+  // overrode the dark page background, leaving near-white headings/lede/footer
+  // text on a cream page (1.07:1) in dark mode.
+  assert.ok(html.includes("@media(prefers-color-scheme:light){:root{--primary:#007466;--page-wash:#f6f9fa}}"));
+  assert.ok(!/(^|[}\n]):root\{--primary:#007466/.test(html),"light vars must not apply unconditionally");
+  const fix=html.indexOf("Dark-mode contrast fix");
+  const layer=html.slice(fix,html.indexOf("</style>",fix));
+  assert.ok(layer.includes("--primary:#35c9b8"),"dark primary ink lightened");
+  assert.ok(layer.includes(".level-pill.active{background:#0b6e63;color:#fff"));
+  assert.ok(layer.includes(".chapter-tab.active{background:#0b6e63;color:#fff"));
+  assert.ok(layer.includes("body,.v2-global{background:var(--page-wash)}"));
+  // White text on the primary-button gradient needs >=4.5:1 at both stops.
+  assert.ok(html.includes("linear-gradient(135deg,#00796b,#00695f)"));
+  assert.ok(!html.includes("#009688"),"3.67:1 gradient stop removed");
+  assert.ok(html.includes(".edu-video-status{font-size:.9rem;color:var(--on-surface-variant)"));
+});

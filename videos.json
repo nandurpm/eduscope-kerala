@@ -2,34 +2,74 @@
   "schema": 1,
   "channelId": "UC2NG5EOpzBRFZLqI-48zQ7Q",
   "source": "YouTube official public Atom feed",
-  "lastSuccess": "2026-12-26T10:39:56.979105+00:00",
-  "seededVerified": "2026-12-26",
+  "lastSuccess": "2026-12-26T16:59:35.791656+00:00",
   "episodes": {
     "ES27-001": {
       "videoId": "VHjlaWjKJsI",
-      "title": "സമാന്തരശ്രേണികൾ | Arithmetic Sequences | SSLC Maths 2027",
-      "publishedAt": "2026-12-24"
+      "title": "സമാന്തരശ്രേണികൾ | Arithmetic Sequences | SSLC Maths 2027 | Class 10 | EduScope Kerala",
+      "publishedAt": "2026-12-24T11:30:02+00:00"
     },
     "ES27-002": {
       "videoId": "tdX3dWBVYjA",
-      "title": "ഡിസൈൻ ഫാക്ടറി (Design Factory) | SSLC 2027 ICT Chapter 1",
-      "publishedAt": "2026-12-24"
+      "title": "ഡിസൈൻ ഫാക്ടറി (Design Factory) | SSLC 2027 Class 10 ICT Chapter 1 | Inkscape Full Lesson",
+      "publishedAt": "2026-12-24T14:30:04+00:00"
     },
     "ES27-003": {
       "videoId": "3ztK-Mdt584",
-      "title": "SSLC 2027 Social Science I | Chapter 01: മാനവികത (Humanism)",
-      "publishedAt": "2026-12-25"
+      "title": "SSLC 2027 Social Science I | Chapter 01: മാനവികത (Humanism) | Complete Class & SCERT Model 2026 Q&A",
+      "publishedAt": "2026-12-25T11:30:02+00:00"
     },
     "ES27-004": {
       "videoId": "55GB_O80L9U",
-      "title": "SSLC 2027 Social Science II Ch 1 | ദിനാന്തരീക്ഷസ്ഥിതിയും കാലാവസ്ഥയും",
-      "publishedAt": "2026-12-25"
+      "title": "SSLC 2027 Social Science II Ch 1 | ദിനാന്തരീക്ഷസ്ഥിതിയും കാലാവസ്ഥയും | Full Chapter + 2026 Model Q&A",
+      "publishedAt": "2026-12-25T14:30:09+00:00"
     },
     "ES27-005": {
       "videoId": "4umA1CoyerM",
-      "title": "SSLC 2027 Chemistry Ch 1 | ഓർഗാനിക് സംയുക്തങ്ങളുടെ നാമകരണവും ഐസോമെറിസവും",
-      "publishedAt": "2026-12-26"
+      "title": "SSLC 2027 Chemistry Ch 1 | ഓർഗാനിക് സംയുക്തങ്ങളുടെ നാമകരണവും ഐസോമെറിസവും | Full Chapter + 2026 Q&A",
+      "publishedAt": "2026-12-26T11:30:27+00:00"
+    },
+    "ES27-006": {
+      "videoId": "ScxxMUbLjKg",
+      "title": "SSLC 2027 Physics Ch 1: ശബ്ദതരംഗങ്ങൾ (Sound Waves) | SCERT Full Class & 2026 Model Q&A",
+      "publishedAt": "2026-12-26T14:30:02+00:00"
     }
   },
-  "unmatched": []
+  "unmatched": [
+    {
+      "videoId": "Ivd6UL1rhpo",
+      "title": "SSLC 2027 Physics Ch 1 | ശബ്ദതരംഗങ്ങൾ (Sound Waves) Quick Revision #Shorts",
+      "reason": "No unique verified episode match"
+    },
+    {
+      "videoId": "8ZAzK2XM1xk",
+      "title": "Why did even the \"most merciful\" villagers throw stones at a winged old man? #Shorts",
+      "reason": "No unique verified episode match"
+    },
+    {
+      "videoId": "3rraGkNPzOE",
+      "title": "SSLC 2027 Chemistry Ch 1 | ഓർഗാനിക് സംയുക്തങ്ങളുടെ നാമകരണവും ഐസോമെറിസവും #Shorts",
+      "reason": "No unique verified episode match"
+    },
+    {
+      "videoId": "R63KSKkYT5w",
+      "title": "SSLC 2027 Social Science II Ch 1 | ദിനാന്തരീക്ഷസ്ഥിതിയും കാലാവസ്ഥയും #Shorts",
+      "reason": "No unique verified episode match"
+    },
+    {
+      "videoId": "lBADhS1-_OA",
+      "title": "SSLC 2027 Social Science I Ch 1 | മാനവികത (Humanism) Quick Revision #Shorts",
+      "reason": "No unique verified episode match"
+    },
+    {
+      "videoId": "dmWu_VaNO4Q",
+      "title": "SSLC 2027 ICT Ch 1 | ഡിസൈൻ ഫാക്ടറി (Design Factory) Inkscape Revision #Shorts",
+      "reason": "No unique verified episode match"
+    },
+    {
+      "videoId": "cBs5ECQ9RrI",
+      "title": "SSLC 2027 Maths Ch 1 | സമാന്തരശ്രേണികൾ (Arithmetic Sequences) Quick Revision #Shorts",
+      "reason": "No unique verified episode match"
+    }
+  ]
 }

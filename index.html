@@ -808,7 +808,43 @@ html{scrollbar-gutter:stable;}
 .v2-flex{align-items:flex-start;}
 }
 
-  </style>
+  
+/* ===== EduScope visual refresh 2026-12-26 (presentation only) ===== */
+:root{--primary:#007a70;--primary-hover:#005f57;--accent-blue:#1565c0;--outline-variant:#d7e6e2;--radius-lg:20px;--shadow-card:0 4px 18px #0b3b3522,0 1px 4px #0b3b3514;--shadow-lift:0 14px 32px #0b3b352e}
+body{background:linear-gradient(180deg,#eaf7f2 0,#fbfdf9 340px,#fbfdf9 100%)}
+.site-header{position:sticky;top:0;z-index:40;backdrop-filter:blur(14px);background:#ffffffd9;border-bottom:1px solid var(--outline-variant);box-shadow:0 2px 14px #0b3b3514}
+.brand-logo{border-radius:14px;box-shadow:var(--shadow-card)}
+.page-grid{max-width:1240px;margin-inline:auto;padding-inline:clamp(.75rem,3vw,2rem)}
+.panel,.status-card,.video-tile,.callout{border-radius:var(--radius-lg);box-shadow:var(--shadow-card);border:1px solid var(--outline-variant)}
+.panel{padding:clamp(1rem,2.5vw,1.6rem)}
+.section-title{letter-spacing:-.01em;line-height:1.3}
+.study-hero{border-radius:26px;box-shadow:var(--shadow-lift);overflow:hidden;background:linear-gradient(120deg,#e6f7f1,#fff8e1 55%,#e3f1f3)}
+.study-hero h2{font-size:clamp(1.9rem,5vw,3rem);letter-spacing:-.02em}
+.btn{border-radius:999px;font-weight:700;min-height:44px;padding-inline:1.15rem}
+.btn-primary{background:linear-gradient(135deg,#009688,#007a70);box-shadow:0 6px 16px #007a7040}
+.btn-primary:hover{background:linear-gradient(135deg,#007a70,#005f57)}
+.chip{border-radius:999px;font-weight:700}
+.kpi-value{font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.02em}
+.progress-track{height:12px;border-radius:999px;overflow:hidden;background:#e0efec}
+.progress-fill{background:linear-gradient(90deg,#26a69a,#007a70);border-radius:999px}
+.input-control,.select-control{border-radius:14px;min-height:46px}
+.nav-tabs button,.level-pill{border-radius:999px;font-weight:650}
+#home-today-lessons article{border-radius:16px;box-shadow:var(--shadow-card)}
+.edu-vcard,.edu-scard{box-shadow:var(--shadow-card)}
+table{border-radius:14px;overflow:hidden}
+details{border-radius:14px}
+:focus-visible{outline:3px solid #ffb932;outline-offset:2px}
+@media(max-width:640px){.panel{border-radius:18px}.study-hero{border-radius:20px}.btn{width:auto}}
+@media(prefers-color-scheme:dark){
+ :root{color-scheme:dark;--background:#0c1a24;--page-wash:#0c1a24;--surface-container-low:#122936;--surface-container:#173243;--surface-container-high:#1d3d52;--surface-ivory:#10222e;--on-surface:#e8f3f1;--on-surface-variant:#b7cdc9;--outline:#4a6a72;--outline-variant:#274b57;--primary-container:#123c3a;--on-primary-container:#a7e8dd;--accent-blue-soft:#16324a}
+ body{background:linear-gradient(180deg,#0a2a30 0,#0c1a24 340px,#0c1a24 100%);color:var(--on-surface)}
+ .site-header{background:#0c1a24d9}
+ .panel,.status-card,.video-tile,.edu-vcard,.edu-scard,.callout{background:#10222e;color:var(--on-surface)}
+ .study-hero{background:linear-gradient(120deg,#0d3330,#2a2a18 55%,#123243)}
+ .edu-vmeta,.edu-smeta{color:var(--on-surface)}
+ input,select,textarea{background:#0f2735;color:var(--on-surface)}
+}
+</style>
 <!-- Embedded Noto Sans Malayalam font license:
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: Noto

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eduscope-kerala.pages.dev/sitemap.xml

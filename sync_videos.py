@@ -6,6 +6,7 @@ from collections import defaultdict
 ROOT=Path(__file__).resolve().parent
 CHANNEL="UC2NG5EOpzBRFZLqI-48zQ7Q"
 FEED="https://www.youtube.com/xml/feeds/videos.xml?channel_id="+CHANNEL
+PLAYLIST_FEED="https://www.youtube.com/feeds/videos.xml?playlist_id=UU"+CHANNEL[2:]
 PROMO="QC1cP4DqY2U"
 N={"a":"http://www.w3.org/2005/Atom","yt":"http://www.youtube.com/xml/schemas/2015","m":"http://search.yahoo.com/mrss/"}
 ID=re.compile(r"^[\w-]{11}$",re.ASCII)
@@ -53,7 +54,12 @@ def match(record,reg,now):
         if len(tokens)!=1:return None
         row=ids.get(next(iter(tokens)));return row['id'] if row and slot(row)<=now else None
     # No inferred subject or approximate title match. Accept exact title segment only when unique.
-    parts={norm(s) for s in re.split(r'[|•–—]',record['title'])}
+    # Strip a leading "Chapter 01:" style prefix from a segment, e.g.
+    # "SSLC 2027 Social Science I | Chapter 01: മാനവികത (Humanism)".
+    parts=set()
+    for seg in re.split(r'[|•–—]',record['title']):
+        parts.add(norm(seg))
+        parts.add(norm(re.sub(r'(?i)^\s*(?:chapter|unit|lesson|part)\s*\d+\s*[:\-–]\s*','',seg)))
     hits=[]
     for r in reg:
         if r['id'].startswith('ES27-P') or slot(r)>now:continue
@@ -88,13 +94,23 @@ def reconcile(records,reg,previous,now):
     # of continued availability; website labels refresh time and retains a Watch fallback.
     return {'schema':1,'channelId':CHANNEL,'source':'YouTube official public Atom feed','lastSuccess':now.isoformat(),'episodes':mapping,'unmatched':unmatched}
 
+def fetch_records(now):
+    # The channel Atom feed can return zero entries for a channel that does
+    # have public videos; fall back to the uploads-playlist feed, and treat
+    # a still-empty result as a loud failure instead of silently writing an
+    # empty manifest (which marks published lessons "Awaiting upload").
+    for url in (FEED,PLAYLIST_FEED):
+        req=urllib.request.Request(url,headers={'Accept':'application/atom+xml,application/xml'})
+        with urllib.request.urlopen(req,timeout=25) as resp: raw=resp.read(2_000_001)
+        records=parse_feed(raw,now)
+        if records:return records
+    raise ValueError('YouTube feed returned zero videos for a channel with public uploads; keeping previous manifest')
+
 def main():
     reg=json.loads((ROOT/'episodes.json').read_text())
     previous=json.loads((ROOT/'videos.json').read_text())
     now=datetime.now(timezone.utc)
-    req=urllib.request.Request(FEED,headers={'Accept':'application/atom+xml,application/xml'})
-    with urllib.request.urlopen(req,timeout=25) as resp: raw=resp.read(2_000_001)
-    records=parse_feed(raw,now)
+    records=fetch_records(now)
     out=reconcile(records,reg,previous,now)
     # Keep existing file intact on network/parse error; atomic write only after verification.
     target=ROOT/'videos.json'; temp=ROOT/'videos.json.tmp'

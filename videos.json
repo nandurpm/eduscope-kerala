@@ -3,6 +3,33 @@
   "channelId": "UC2NG5EOpzBRFZLqI-48zQ7Q",
   "source": "YouTube official public Atom feed",
   "lastSuccess": "2026-12-26T10:39:56.979105+00:00",
-  "episodes": {},
+  "seededVerified": "2026-12-26",
+  "episodes": {
+    "ES27-001": {
+      "videoId": "VHjlaWjKJsI",
+      "title": "സമാന്തരശ്രേണികൾ | Arithmetic Sequences | SSLC Maths 2027",
+      "publishedAt": "2026-12-24"
+    },
+    "ES27-002": {
+      "videoId": "tdX3dWBVYjA",
+      "title": "ഡിസൈൻ ഫാക്ടറി (Design Factory) | SSLC 2027 ICT Chapter 1",
+      "publishedAt": "2026-12-24"
+    },
+    "ES27-003": {
+      "videoId": "3ztK-Mdt584",
+      "title": "SSLC 2027 Social Science I | Chapter 01: മാനവികത (Humanism)",
+      "publishedAt": "2026-12-25"
+    },
+    "ES27-004": {
+      "videoId": "55GB_O80L9U",
+      "title": "SSLC 2027 Social Science II Ch 1 | ദിനാന്തരീക്ഷസ്ഥിതിയും കാലാവസ്ഥയും",
+      "publishedAt": "2026-12-25"
+    },
+    "ES27-005": {
+      "videoId": "4umA1CoyerM",
+      "title": "SSLC 2027 Chemistry Ch 1 | ഓർഗാനിക് സംയുക്തങ്ങളുടെ നാമകരണവും ഐസോമെറിസവും",
+      "publishedAt": "2026-12-26"
+    }
+  },
   "unmatched": []
 }

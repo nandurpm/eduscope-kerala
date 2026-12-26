@@ -1,7 +1,8 @@
 import unittest, json
 from pathlib import Path
 from datetime import datetime, timezone
-from sync_videos import match,reconcile,parse_feed,CHANNEL,slot
+from sync_videos import match,reconcile,parse_feed,fetch_records,CHANNEL,slot
+from unittest.mock import patch
 NOW=datetime(2027,1,1,tzinfo=timezone.utc)
 REG=[{'id':'ES27-001','date':'2026-12-24','time':'17:00','title':'സമാന്തരശ്രേണികൾ','englishTitle':'Arithmetic Sequences'},{'id':'ES27-002','date':'2026-12-24','time':'20:00','title':'ഡിസൈൻ ഫാക്ടറി','englishTitle':'Design Factory'},{'id':'ES27-P001','date':'2027-02-01','time':'17:00','title':'Paper','englishTitle':''}]
 BASE={'channelId':CHANNEL,'episodes':{}}
@@ -31,6 +32,17 @@ class Tests(unittest.TestCase):
  def test_title(self):self.assertEqual(match(rec(),REG,NOW),'ES27-001')
  def test_bilingual_exact_pair(self):self.assertEqual(match(rec('ഡിസൈൻ ഫാക്ടറി (Design Factory) | Class 10 ICT'),REG,NOW),'ES27-002')
  def test_no_fuzzy(self):self.assertIsNone(match(rec('A commentary on Arithmetic Sequences'),REG,NOW))
+ def test_chapter_prefix_segment(self):
+  reg=[{'id':'ES27-003','date':'2026-12-25','time':'17:00','title':'മാനവികത','englishTitle':'Humanism'}]
+  self.assertEqual(match(rec('SSLC 2027 Social Science I | Chapter 01: മാനവികത (Humanism)'),reg,NOW),'ES27-003')
+ def test_zero_feed_is_loud(self):
+  empty=f'<feed xmlns="http://www.w3.org/2005/Atom" xmlns:yt="http://www.youtube.com/xml/schemas/2015"><yt:channelId>{CHANNEL}</yt:channelId></feed>'.encode()
+  class Resp:
+   def __enter__(self):return self
+   def __exit__(self,*a):return False
+   def read(self,n=-1):return empty
+  with patch('sync_videos.urllib.request.urlopen',return_value=Resp()):
+   with self.assertRaises(ValueError):fetch_records(NOW)
  def test_future_slot(self):self.assertIsNone(match(rec('ES27-P001'),REG,NOW))
  def test_multiple_ids(self):self.assertIsNone(match(rec('ES27-001 ES27-002'),REG,NOW))
  def test_conflict(self):

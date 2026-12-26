@@ -1041,6 +1041,37 @@ body,.v2-global{background:var(--page-wash)}
  .brand-logo{width:40px;height:40px}
  .v2-global-inner label{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 }
+
+/* Featured videos + motion (2026-12-26) */
+.edu-featured{margin-top:1rem}
+.edu-auto{margin-top:1rem;border:1px solid var(--outline-variant);border-radius:16px;overflow:hidden;background:#09172c}.edu-auto .edu-vthumb{aspect-ratio:16/9}.edu-auto-frame{width:100%;aspect-ratio:16/9;display:block;border:0;background:#09172c}
+.edu-featured-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1rem;margin-top:1rem}
+.edu-vcard{border:1px solid var(--outline-variant);border-radius:16px;background:#fff;overflow:hidden;min-width:0}
+.edu-vthumb{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;cursor:pointer;background:#09172c}
+.edu-vthumb img{width:100%;height:100%;object-fit:cover;display:block}
+.edu-vplay{position:absolute;inset:0;display:grid;place-items:center}
+.edu-vplay span{width:58px;height:58px;border-radius:50%;background:#e62117;color:#fff;display:grid;place-items:center;font-size:1.35rem;box-shadow:0 6px 18px #0006}
+.edu-vmeta{padding:.85rem 1rem 1rem}
+.edu-vmeta h3{margin:.35rem 0;font-size:1rem;line-height:1.45}
+.edu-vframe{width:100%;aspect-ratio:16/9;display:block;border:0;background:#09172c}
+.edu-shorts-row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,180px);gap:.8rem;overflow-x:auto;padding:.4rem .1rem 1rem;scroll-snap-type:x mandatory}
+.edu-scard{scroll-snap-align:start;border:1px solid var(--outline-variant);border-radius:16px;background:#fff;overflow:hidden}
+.edu-sthumb{position:relative;display:block;width:100%;aspect-ratio:9/16;border:0;padding:0;cursor:pointer;background:#09172c}
+.edu-sthumb img{width:100%;height:100%;object-fit:cover;display:block}
+.edu-smeta{padding:.6rem .7rem .8rem;font-size:.82rem;line-height:1.4}
+.edu-sframe{width:100%;aspect-ratio:9/16;display:block;border:0;background:#09172c}
+@media(prefers-reduced-motion:no-preference){
+ .reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease-out,transform .55s ease-out}
+ .reveal.in{opacity:1;transform:none}
+ .edu-vcard,.edu-scard{transition:transform .22s ease-out,box-shadow .22s ease-out}
+ @media(hover:hover){.edu-vcard:hover,.edu-scard:hover{transform:translateY(-4px);box-shadow:0 12px 26px #173e4e22}
+ .edu-vthumb:hover .edu-vplay span,.edu-sthumb:hover .edu-vplay span{transform:scale(1.12)}}
+ .edu-vplay span{transition:transform .2s ease-out;animation:edu-pulse 2.4s ease-in-out infinite}
+ @keyframes edu-pulse{0%,100%{box-shadow:0 6px 18px #0006,0 0 0 0 #e6211744}50%{box-shadow:0 6px 18px #0006,0 0 0 12px #e6211700}}
+ .study-hero{background-size:180% 180%;animation:edu-hero 14s ease-in-out infinite alternate}
+ @keyframes edu-hero{from{background-position:0% 40%}to{background-position:100% 60%}}
+ .status-card .kpi-value{animation:fadeSlide .5s ease-out backwards}
+}
 .skip-link{position:absolute;left:1rem;top:-4rem;z-index:50;background:#007a70;color:#fff;padding:.7rem 1rem;border-radius:0 0 .6rem .6rem;font-weight:700;transition:top .15s}.skip-link:focus{top:0;color:#fff}
 </style></head>
 <body>
@@ -1149,6 +1180,26 @@ body,.v2-global{background:var(--page-wash)}
           <div style="margin-top:1rem;">
             <button type="button" class="btn btn-ghost" onclick="switchView('calendar', '153-എപ്പിസോഡ് കലണ്ടർ')">153-എപ്പിസോഡ് മുഴുവൻ കലണ്ടർ കാണുക</button>
           </div>
+        </div>
+
+
+        <div class="panel edu-featured" id="edu-featured-videos">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+            <h3 class="section-title">പ്രധാന വീഡിയോകൾ</h3>
+            <span class="chip" data-status="ok">Featured Videos · YouTube</span>
+          </div>
+          <p class="lede" style="font-size:0.9rem;">@EduScopeKerala ചാനലിലെ ഏറ്റവും പുതിയ പൂർണ്ണ പാഠ വീഡിയോകൾ. Thumbnail ക്ലിക്ക് ചെയ്താൽ ഇവിടെത്തന്നെ പ്ലേ ചെയ്യാം.</p>
+          
+          <div class="edu-auto reveal">
+            <button type="button" class="edu-vthumb" data-edu-playlist="UU2NG5EOpzBRFZLqI-48zQ7Q" aria-label="Play latest EduScope Kerala uploads">
+              <img src="https://i.ytimg.com/vi/4umA1CoyerM/hqdefault.jpg" alt="" loading="lazy" decoding="async">
+              <span class="edu-vplay"><span>▶</span></span>
+            </button>
+          </div>
+          <p class="kpi-caption" style="margin-top:.5rem">▶ ഏറ്റവും പുതിയ അപ്‌ലോഡുകൾ · Latest uploads — പുതിയ വീഡിയോകൾ ചാനലിൽ വരുമ്പോൾ ഇവിടെ സ്വയം അപ്ഡേറ്റ് ആകും (auto-updates from @EduScopeKerala).</p>
+<div class="edu-featured-grid"><article class="edu-vcard reveal"><button type="button" class="edu-vthumb" data-edu-video="4umA1CoyerM" aria-label="Play: SSLC 2027 Chemistry Ch 1 | ഓർഗാനിക് സംയുക്തങ്ങളുടെ നാമകരണവും ഐസോമെറിസവും"><img src="https://i.ytimg.com/vi/4umA1CoyerM/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="edu-vplay"><span>▶</span></span></button><div class="edu-vmeta"><span class="chip" data-status="ok">Chemistry</span><h3>SSLC 2027 Chemistry Ch 1 | ഓർഗാനിക് സംയുക്തങ്ങളുടെ നാമകരണവും ഐസോമെറിസവും</h3><p class="kpi-caption">16:10 · 26 Dec 2026 · <a href="https://www.youtube.com/watch?v=4umA1CoyerM" target="_blank" rel="noopener noreferrer">YouTube-ൽ കാണുക ↗</a></p></div></article><article class="edu-vcard reveal"><button type="button" class="edu-vthumb" data-edu-video="55GB_O80L9U" aria-label="Play: SSLC 2027 Social Science II Ch 1 | ദിനാന്തരീക്ഷസ്ഥിതിയും കാലാവസ്ഥയും"><img src="https://i.ytimg.com/vi/55GB_O80L9U/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="edu-vplay"><span>▶</span></span></button><div class="edu-vmeta"><span class="chip" data-status="ok">Social Science II</span><h3>SSLC 2027 Social Science II Ch 1 | ദിനാന്തരീക്ഷസ്ഥിതിയും കാലാവസ്ഥയും</h3><p class="kpi-caption">14:47 · 25 Dec 2026 · <a href="https://www.youtube.com/watch?v=55GB_O80L9U" target="_blank" rel="noopener noreferrer">YouTube-ൽ കാണുക ↗</a></p></div></article><article class="edu-vcard reveal"><button type="button" class="edu-vthumb" data-edu-video="3ztK-Mdt584" aria-label="Play: SSLC 2027 Social Science I | Chapter 01: മാനവികത (Humanism)"><img src="https://i.ytimg.com/vi/3ztK-Mdt584/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="edu-vplay"><span>▶</span></span></button><div class="edu-vmeta"><span class="chip" data-status="ok">Social Science I</span><h3>SSLC 2027 Social Science I | Chapter 01: മാനവികത (Humanism)</h3><p class="kpi-caption">11:33 · 25 Dec 2026 · <a href="https://www.youtube.com/watch?v=3ztK-Mdt584" target="_blank" rel="noopener noreferrer">YouTube-ൽ കാണുക ↗</a></p></div></article><article class="edu-vcard reveal"><button type="button" class="edu-vthumb" data-edu-video="tdX3dWBVYjA" aria-label="Play: ഡിസൈൻ ഫാക്ടറി (Design Factory) | SSLC 2027 ICT Chapter 1"><img src="https://i.ytimg.com/vi/tdX3dWBVYjA/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="edu-vplay"><span>▶</span></span></button><div class="edu-vmeta"><span class="chip" data-status="ok">ICT</span><h3>ഡിസൈൻ ഫാക്ടറി (Design Factory) | SSLC 2027 ICT Chapter 1</h3><p class="kpi-caption">13:02 · 24 Dec 2026 · <a href="https://www.youtube.com/watch?v=tdX3dWBVYjA" target="_blank" rel="noopener noreferrer">YouTube-ൽ കാണുക ↗</a></p></div></article><article class="edu-vcard reveal"><button type="button" class="edu-vthumb" data-edu-video="VHjlaWjKJsI" aria-label="Play: സമാന്തരശ്രേണികൾ | Arithmetic Sequences | SSLC Maths 2027"><img src="https://i.ytimg.com/vi/VHjlaWjKJsI/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="edu-vplay"><span>▶</span></span></button><div class="edu-vmeta"><span class="chip" data-status="ok">Mathematics</span><h3>സമാന്തരശ്രേണികൾ | Arithmetic Sequences | SSLC Maths 2027</h3><p class="kpi-caption">14:42 · 24 Dec 2026 · <a href="https://www.youtube.com/watch?v=VHjlaWjKJsI" target="_blank" rel="noopener noreferrer">YouTube-ൽ കാണുക ↗</a></p></div></article></div>
+          <h4 class="subhead" style="margin-top:1.2rem">Shorts · ദ്രുത റിവിഷൻ</h4>
+          <div class="edu-shorts-row"><article class="edu-scard reveal"><button type="button" class="edu-sthumb" data-edu-short="8ZAzK2XM1xk" aria-label="Play Short: Why did even the “most merciful” villagers throw stones at a winged old man?"><img src="https://i.ytimg.com/vi/8ZAzK2XM1xk/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="edu-vplay"><span>▶</span></span></button><div class="edu-smeta">Why did even the “most merciful” villagers throw stones at a winged old man? · <a href="https://www.youtube.com/shorts/8ZAzK2XM1xk" target="_blank" rel="noopener noreferrer">Shorts ↗</a></div></article><article class="edu-scard reveal"><button type="button" class="edu-sthumb" data-edu-short="3rraGkNPzOE" aria-label="Play Short: Chemistry Ch 1 | Nomenclature and Isomerism"><img src="https://i.ytimg.com/vi/3rraGkNPzOE/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="edu-vplay"><span>▶</span></span></button><div class="edu-smeta">Chemistry Ch 1 | Nomenclature and Isomerism · <a href="https://www.youtube.com/shorts/3rraGkNPzOE" target="_blank" rel="noopener noreferrer">Shorts ↗</a></div></article><article class="edu-scard reveal"><button type="button" class="edu-sthumb" data-edu-short="R63KSKkYT5w" aria-label="Play Short: Social Science II Ch 1 | Weather and Climate"><img src="https://i.ytimg.com/vi/R63KSKkYT5w/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="edu-vplay"><span>▶</span></span></button><div class="edu-smeta">Social Science II Ch 1 | Weather and Climate · <a href="https://www.youtube.com/shorts/R63KSKkYT5w" target="_blank" rel="noopener noreferrer">Shorts ↗</a></div></article><article class="edu-scard reveal"><button type="button" class="edu-sthumb" data-edu-short="lBADhS1-_OA" aria-label="Play Short: Social Science I Ch 1 | Humanism Quick Revision"><img src="https://i.ytimg.com/vi/lBADhS1-_OA/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="edu-vplay"><span>▶</span></span></button><div class="edu-smeta">Social Science I Ch 1 | Humanism Quick Revision · <a href="https://www.youtube.com/shorts/lBADhS1-_OA" target="_blank" rel="noopener noreferrer">Shorts ↗</a></div></article><article class="edu-scard reveal"><button type="button" class="edu-sthumb" data-edu-short="dmWu_VaNO4Q" aria-label="Play Short: ICT Ch 1 | Design Factory Inkscape Revision"><img src="https://i.ytimg.com/vi/dmWu_VaNO4Q/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="edu-vplay"><span>▶</span></span></button><div class="edu-smeta">ICT Ch 1 | Design Factory Inkscape Revision · <a href="https://www.youtube.com/shorts/dmWu_VaNO4Q" target="_blank" rel="noopener noreferrer">Shorts ↗</a></div></article><article class="edu-scard reveal"><button type="button" class="edu-sthumb" data-edu-short="cBs5ECQ9RrI" aria-label="Play Short: Maths Ch 1 | Arithmetic Sequences Quick Revision"><img src="https://i.ytimg.com/vi/cBs5ECQ9RrI/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="edu-vplay"><span>▶</span></span></button><div class="edu-smeta">Maths Ch 1 | Arithmetic Sequences Quick Revision · <a href="https://www.youtube.com/shorts/cBs5ECQ9RrI" target="_blank" rel="noopener noreferrer">Shorts ↗</a></div></article><article class="edu-scard reveal"><button type="button" class="edu-sthumb" data-edu-short="QC1cP4DqY2U" aria-label="Play Short: EduScope Kerala | SSLC 2027 Animation Classes"><img src="https://i.ytimg.com/vi/QC1cP4DqY2U/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="edu-vplay"><span>▶</span></span></button><div class="edu-smeta">EduScope Kerala | SSLC 2027 Animation Classes · <a href="https://www.youtube.com/shorts/QC1cP4DqY2U" target="_blank" rel="noopener noreferrer">Shorts ↗</a></div></article></div>
         </div>
 
       <!-- Countdown & Progress KPIs -->
@@ -9311,6 +9362,29 @@ const eduBaseInit=initApp;initApp=async function(){
  await eduLoadPublicVideos();};
 
 initApp();
+</script>
+
+<script>
+(function(){
+ document.querySelectorAll('[data-edu-video],[data-edu-short],[data-edu-playlist]').forEach(function(btn){
+  btn.addEventListener('click',function(){
+   var pl=btn.getAttribute('data-edu-playlist');var id=btn.getAttribute('data-edu-video')||btn.getAttribute('data-edu-short');
+   if(pl){if(!/^[A-Za-z0-9_-]{10,}$/.test(pl))return;}else if(!/^[A-Za-z0-9_-]{11}$/.test(id))return;
+   var f=document.createElement('iframe');
+   f.className=pl?'edu-auto-frame':(btn.hasAttribute('data-edu-short')?'edu-sframe':'edu-vframe');
+   f.src=pl?'https://www.youtube-nocookie.com/embed/videoseries?list='+pl+'&autoplay=1&rel=0':'https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+   f.title='EduScope Kerala video';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+   f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+   btn.replaceWith(f);
+  });
+ });
+ var els=document.querySelectorAll('.edu-featured .reveal, #view-home .status-card, #view-home .panel');
+ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+  els.forEach(function(el){if(!el.classList.contains('reveal'))el.classList.add('reveal');});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e,i){if(e.isIntersecting){e.target.style.transitionDelay=(i%4*70)+'ms';e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+  els.forEach(function(el){io.observe(el);});
+ }else{els.forEach(function(el){el.classList.add('in');});}
+})();
 </script>
 </body>
 </html>

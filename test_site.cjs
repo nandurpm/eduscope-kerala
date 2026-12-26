@@ -137,3 +137,16 @@ test("Home shows today's lessons plus next, countdowns from current IST date, no
   assert.match(v2El("countdown-main-days").textContent,/Tomorrow/);
  `);
 });
+
+test("Featured videos section embeds verified channel videos with click-to-play facade",()=>{
+  for(const id of ["4umA1CoyerM","55GB_O80L9U","3ztK-Mdt584","tdX3dWBVYjA","VHjlaWjKJsI"]) assert.ok(html.includes(`data-edu-video="${id}"`),id);
+  for(const id of ["8ZAzK2XM1xk","QC1cP4DqY2U"]) assert.ok(html.includes(`data-edu-short="${id}"`),id);
+  assert.ok(html.includes("പ്രധാന വീഡിയോകൾ"));
+  assert.ok(html.includes("youtube-nocookie.com/embed/"));
+  assert.ok(html.includes("prefers-reduced-motion"));
+});
+
+test("Featured player auto-embeds channel uploads playlist",()=>{
+  assert.ok(html.includes('data-edu-playlist="UU2NG5EOpzBRFZLqI-48zQ7Q"'));
+  assert.ok(html.includes("embed/videoseries?list="));
+});

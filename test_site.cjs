@@ -156,3 +156,12 @@ test("Visual refresh layer present with dark-mode and sticky header",()=>{
   assert.ok(html.includes("prefers-color-scheme:dark"));
   assert.ok(html.includes("position:sticky"));
 });
+
+test("Dark-mode contrast fix re-darkens white-hardcoded cards after light rules",()=>{
+  const fix=html.indexOf("Dark-mode contrast fix");
+  assert.ok(fix>html.indexOf(".edu-scard{scroll-snap-align"),"fix layer must come after light card rules");
+  const layer=html.slice(fix,html.indexOf("</style>",fix));
+  for(const sel of [".edu-vcard",".edu-scard",".status-card",".v2-promo",".video-tile","#exams-grid details",".study-hero h2"]) assert.ok(layer.includes(sel),sel);
+  assert.ok(layer.includes("background:#10222e"));
+  assert.ok(!/background:(#fff|white)\b/.test(layer),"no white surfaces in dark layer");
+});

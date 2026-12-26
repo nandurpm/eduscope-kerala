@@ -116,3 +116,24 @@ test("Homepage study actions precede the countdown and all nine sections remain"
  assert.equal((html.match(/<section id="view-/g)||[]).length,9);
  assert.equal((source.match(/function eduLoadPublicVideos/g)||[]).length,1);
 });
+
+test("Home shows today's lessons plus next, countdowns from current IST date, no stale fallbacks",()=>{
+ assert.ok(!html.includes("68 ദിവസം"));
+ assert.ok(!html.includes("55 ദിവസം"));
+ assert.ok(!html.includes("അവലംബ തീയതി: 2026 ഡിസംബർ 23"));
+ run(`
+  v2TodayIST=()=>"2026-12-26";
+  updateCountdowns();
+  assert.equal(v2El("countdown-main-days").textContent,"65 ദിവസം");
+  assert.equal(v2El("countdown-model-days").textContent,"52 ദിവസം");
+  assert.equal(v2El("countdown-it-days").textContent,"37 ദിവസം");
+  renderHome();
+  const cards=v2El("home-today-lessons").innerHTML;
+  assert.ok(cards.includes("ഇന്ന്"));
+  assert.ok(cards.includes("നാളെ"));
+  assert.equal((cards.match(/<article/g)||[]).length,4);
+  v2TodayIST=()=>"2027-02-28";
+  updateCountdowns();
+  assert.match(v2El("countdown-main-days").textContent,/Tomorrow/);
+ `);
+});

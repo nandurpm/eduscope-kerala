@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#007a70">
   <meta name="artifact-type" content="dashboard">
   <meta name="design-style" content="vitals">
   <meta name="description" content="Kerala SSLC 2027 പഠനസഹായി. 78 അധ്യായങ്ങൾ, 75 ചോദ്യപേപ്പറുകൾ, മലയാളം ക്വിസുകൾ, വീഡിയോ കലണ്ടർ, പഠന പ്ലാനർ.">
@@ -1040,8 +1041,10 @@ body,.v2-global{background:var(--page-wash)}
  .brand-logo{width:40px;height:40px}
  .v2-global-inner label{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 }
+.skip-link{position:absolute;left:1rem;top:-4rem;z-index:50;background:#007a70;color:#fff;padding:.7rem 1rem;border-radius:0 0 .6rem .6rem;font-weight:700;transition:top .15s}.skip-link:focus{top:0;color:#fff}
 </style></head>
 <body>
+<a class="skip-link" href="#main-content">ഉള്ളടക്കത്തിലേക്ക് പോകുക</a>
 <div class="app-shell">
   <header class="site-header">
     <div class="header-inner">
@@ -1085,7 +1088,7 @@ body,.v2-global{background:var(--page-wash)}
     </div>
   </nav>
 
-  <div class="v2-global"><div class="v2-global-inner"><label for="global-search">🔍 EduScope Search • പാഠം / പേപ്പർ</label><input id="global-search" type="search" aria-controls="global-search-results" class="input-control" placeholder="ICT, സമാന്തരശ്രേണികൾ, ES27-001, 2026 Biology…" oninput="v2GlobalSearch()" autocomplete="off"></div><div id="global-search-results" class="v2-global-results" hidden aria-live="polite"></div></div><main class="page-grid">
+  <div class="v2-global"><div class="v2-global-inner"><label for="global-search">🔍 EduScope Search • പാഠം / പേപ്പർ</label><input id="global-search" type="search" aria-controls="global-search-results" class="input-control" placeholder="ICT, സമാന്തരശ്രേണികൾ, ES27-001, 2026 Biology…" oninput="v2GlobalSearch()" autocomplete="off"></div><div id="global-search-results" class="v2-global-results" hidden aria-live="polite"></div></div><main class="page-grid" id="main-content" tabindex="-1">
     <!-- Future Class Level Notice Banner (hidden when SSLC active) -->
     <div id="future-class-banner" class="callout-warn" style="display:none;">
       <strong id="future-class-title">Plus One (Class 11) മൊഡ്യൂൾ</strong>
@@ -1139,9 +1142,9 @@ body,.v2-global{background:var(--page-wash)}
         <div class="panel">
           <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap;">
             <h3 class="section-title"><span id="lesson-window">ഇന്നത്തെ പാഠങ്ങൾ</span></h3>
-            <span class="chip" data-status="info">Latest verified plan · IST</span>
+            <span class="chip" data-status="info" id="lesson-plan-chip">ഇന്നത്തെ പ്ലാൻ · IST</span>
           </div>
-          <p class="lede" style="font-size:0.9rem;">153-എപ്പിസോഡ് മാസ്റ്റർ പദ്ധതി അനുസരിച്ച് അടുത്ത പാഠങ്ങൾ. നില 24 ഡിസംബർ 2026-ലെ സ്ഥിരീകരിച്ച സ്നാപ്പ്ഷോട്ട്; ഷെഡ്യൂളുകൾ മാറാം.</p>
+          <p class="lede" style="font-size:0.9rem;">153-എപ്പിസോഡ് മാസ്റ്റർ പദ്ധതി അനുസരിച്ച് ഇന്നത്തെയും അടുത്തതുമായ പാഠങ്ങൾ. ഇന്നത്തെ തീയതി (IST) അനുസരിച്ച് ഇത് സ്വയം പുതുക്കും; ഷെഡ്യൂളുകൾ മാറാം.</p>
           <div id="home-today-lessons" style="display:grid; gap:0.65rem; margin-top:1rem;"></div>
           <div style="margin-top:1rem;">
             <button type="button" class="btn btn-ghost" onclick="switchView('calendar', '153-എപ്പിസോഡ് കലണ്ടർ')">153-എപ്പിസോഡ് മുഴുവൻ കലണ്ടർ കാണുക</button>
@@ -1152,12 +1155,12 @@ body,.v2-global{background:var(--page-wash)}
       <div class="card-grid">
         <div class="status-card" data-status="blue">
           <p class="kpi-label">ആദ്യ എഴുത്തുപരീക്ഷ — മലയാളം I (2027 മാർച്ച് 1)</p>
-          <p class="kpi-value" id="countdown-main-days">68 ദിവസം</p>
-          <p class="kpi-caption" id="countdown-ref-note">അവലംബ തീയതി: 2026 ഡിസംബർ 23 (09:30–11:15 IST)</p>
+          <p class="kpi-value" id="countdown-main-days" aria-live="polite">—</p>
+          <p class="kpi-caption" id="countdown-ref-note">IST • ഔദ്യോഗിക അറിയിപ്പിന്റെ തീയതികൾ; സ്കൂൾ വഴി അന്തിമ സ്ഥിരീകരണം (09:30–11:15 IST)</p>
         </div>
         <div class="status-card" data-status="warn">
           <p class="kpi-label">മോഡൽ പരീക്ഷാ വിൻഡോ (2027 ഫെബ്രുവരി 16–20)</p>
-          <p class="kpi-value" id="countdown-model-days">55 ദിവസം</p>
+          <p class="kpi-value" id="countdown-model-days" aria-live="polite">—</p>
           <p class="kpi-caption">IT പ്രാക്ടിക്കൽ: 2027 ഫെബ്രുവരി 1–15 (<span id="countdown-it-days">—</span>)</p>
         </div>
         <div class="status-card">
@@ -1723,6 +1726,7 @@ body,.v2-global{background:var(--page-wash)}
       <a href="https://www.youtube.com/@EduScopeKerala" target="_blank" rel="noopener noreferrer">YouTube</a> • <a href="https://www.instagram.com/eduscopekerala/" target="_blank" rel="noopener noreferrer">Instagram</a> • Version 2.0
     </div>
   </footer>
+  <noscript><p class="callout-warn" style="margin:1rem;">ഈ പേജിലെ പാഠങ്ങൾ, കൗണ്ട്ഡൗൺ, ക്വിസ് എന്നിവ കാണാൻ JavaScript ഓൺ ചെയ്യുക. / Please enable JavaScript to see lessons, countdowns and quizzes.</p></noscript>
 </div>
 
 <api-shim></api-shim>
@@ -8874,7 +8878,7 @@ selectClassLevel=function(level) {
  if(level!=="sslc"||v2El("main-nav-tabs").classList.contains("open"))switchView("home"); // keep active SSLC content explicitly separate
 };
 function examLabel(today,start,end){
- if(today<start)return ((Date.parse(start)-Date.parse(today))/86400000)+" ദിവസം";
+ if(today<start){const days=(Date.parse(start)-Date.parse(today))/86400000;return days===1?"നാളെ / Tomorrow":days+" ദിവസം";}
  if(today>end)return "പൂർത്തിയായി / Completed";
  return today===start?"ഇന്ന് / Today":"നടക്കുന്നു / In progress";
 }
@@ -8885,12 +8889,20 @@ function updateCountdowns() {
  v2El("countdown-it-days").textContent=examLabel(today,"2027-02-01","2027-02-15");
  if(v2El("countdown-ref-note"))v2El("countdown-ref-note").textContent="IST • ഔദ്യോഗിക അറിയിപ്പിന്റെ തീയതികൾ; സ്കൂൾ വഴി അന്തിമ സ്ഥിരീകരണം";
 };
+function v2FormatDateMl(iso){
+ try{return new Intl.DateTimeFormat("ml-IN",{timeZone:"Asia/Kolkata",weekday:"short",day:"numeric",month:"short",year:"numeric"}).format(new Date(iso+"T12:00:00+05:30"));}catch{return iso;}
+}
 function renderHome() {
  const today=v2TodayIST();
- const forthcoming=V2_CALENDAR.filter(ep=>ep.date>=today).slice(0,2);
- v2El("lesson-window").textContent=forthcoming.length ? (forthcoming[0].date===today?"ഇന്നത്തെ പാഠങ്ങൾ":"അടുത്ത പാഠങ്ങൾ") : "അവസാന പാഠങ്ങൾ";
+ const todays=V2_CALENDAR.filter(ep=>ep.date===today);
+ const upcoming=V2_CALENDAR.filter(ep=>ep.date>today);
+ const display=todays.length?[...todays,...upcoming.slice(0,2)]:(upcoming.length?upcoming.slice(0,2):V2_CALENDAR.slice(-2));
+ v2El("lesson-window").textContent=todays.length?"ഇന്നത്തെയും അടുത്തതുമായ പാഠങ്ങൾ":(upcoming.length?"അടുത്ത പാഠങ്ങൾ":"അവസാന പാഠങ്ങൾ");
+ const chip=v2El("lesson-plan-chip"); if(chip)chip.textContent="ഇന്ന്: "+v2FormatDateMl(today)+" · IST";
+ const tomorrow=new Date(Date.parse(today)+86400000).toISOString().slice(0,10);
+ const dayBadge=ep=>ep.date===today?"ഇന്ന്":ep.date===tomorrow?"നാളെ":v2FormatDateMl(ep.date);
  const list= v2El("home-today-lessons");
- if(list)list.innerHTML=(forthcoming.length?forthcoming:V2_CALENDAR.slice(-2)).map(ep=>`<article class="status-card" data-status="${v2Badge(ep.status)}"><div class="v2-flex"><strong>${v2Esc(ep.date)} • ${v2Esc(ep.time)} IST</strong><span class="chip" data-status="${v2Badge(ep.status)}">${v2Status(ep.status)}</span></div><p class="kpi-caption">${v2Esc(ep.id)} • ${v2Esc(ep.subject)}</p><p>${v2Esc(ep.title)}</p>${V2_LESSON_BY_ID.has(ep.id)?`<button class="btn btn-ghost" onclick="v2OpenLesson('${ep.id}')">പാഠം തുറക്കുക →</button>`:''}</article>`).join("");
+ if(list)list.innerHTML=display.map(ep=>`<article class="status-card" data-status="${v2Badge(ep.status)}"><div class="v2-flex"><strong>${dayBadge(ep)} • ${v2Esc(ep.time)} IST</strong><span class="chip" data-status="${v2Badge(ep.status)}">${v2Status(ep.status)}</span></div><p class="kpi-caption">${v2Esc(ep.id)} • ${v2Esc(ep.subject)} • ${v2FormatDateMl(ep.date)}</p><p>${v2Esc(ep.title)}</p>${V2_LESSON_BY_ID.has(ep.id)?`<button class="btn btn-ghost" onclick="v2OpenLesson('${ep.id}')">പാഠം തുറക്കുക →</button>`:''}</article>`).join("");
  const quick=v2El("home-quick-subjects");
  if(quick)quick.innerHTML=SUBJECTS_DATA.filter(s=>s.stream!=="optional").map(s=>`<button class="btn btn-ghost" style="justify-content:flex-start;min-height:48px" onclick="openSubjectFromHome('${v2Esc(s.id)}')">${subjectIconSvg(s.id)} ${v2Esc(s.nameMl)}</button>`).join("");
 };

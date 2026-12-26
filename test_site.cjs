@@ -166,6 +166,24 @@ test("Dark-mode contrast fix re-darkens white-hardcoded cards after light rules"
   assert.ok(!/background:(#fff|white)\b/.test(layer),"no white surfaces in dark layer");
 });
 
+test("Audit fixes: manifest matches featured videos, SEO files, wording, version",()=>{
+  const manifest=JSON.parse(fs.readFileSync(__dirname+"/videos.json","utf8"));
+  const featured={"ES27-001":"VHjlaWjKJsI","ES27-002":"tdX3dWBVYjA","ES27-003":"3ztK-Mdt584","ES27-004":"55GB_O80L9U","ES27-005":"4umA1CoyerM"};
+  for(const [ep,id] of Object.entries(featured)){
+    assert.equal(manifest.episodes[ep].videoId,id,ep);
+    assert.ok(html.includes(`data-edu-video="${id}"`),id);
+  }
+  assert.ok(html.includes('<link rel="canonical" href="https://eduscope-kerala.pages.dev/">'));
+  assert.ok(fs.readFileSync(__dirname+"/robots.txt","utf8").includes("Sitemap:"));
+  assert.ok(fs.readFileSync(__dirname+"/sitemap.xml","utf8").includes("https://eduscope-kerala.pages.dev/"));
+  assert.ok(!html.includes("Notebook-ൽ"));
+  assert.ok(!html.includes("മാസ്റ്റർ പ്രൊഡക്ഷൻ രജിസ്റ്റർ"));
+  assert.ok(html.includes("EduScope Kerala V2.1"));
+  assert.ok(!html.includes("V2.0"));
+  assert.ok(html.includes('placeholder="പാഠം തിരയുക"'));
+  assert.ok(html.includes("--label-size: 0.875rem"));
+});
+
 test("Mobile layout layer stacks phone widths with 44px+ targets after dark fix",()=>{
   const layer=html.indexOf('id="mobile-layout-2026-12-26"');
   assert.ok(layer>html.indexOf("Dark-mode contrast fix"),"mobile layer must come last");

@@ -165,3 +165,12 @@ test("Dark-mode contrast fix re-darkens white-hardcoded cards after light rules"
   assert.ok(layer.includes("background:#10222e"));
   assert.ok(!/background:(#fff|white)\b/.test(layer),"no white surfaces in dark layer");
 });
+
+test("Mobile layout layer stacks phone widths with 44px+ targets after dark fix",()=>{
+  const layer=html.indexOf('id="mobile-layout-2026-12-26"');
+  assert.ok(layer>html.indexOf("Dark-mode contrast fix"),"mobile layer must come last");
+  const css=html.slice(layer,html.indexOf("</style>",layer));
+  assert.ok(css.includes("@media(max-width:760px)"));
+  assert.ok(css.includes("@media(max-width:400px)"));
+  for(const sel of [".site-header{position:static",".nav-btn{min-height:48px",".input-control,.select-control{width:100%;min-height:48px;font-size:1rem",".edu-shorts-row{grid-auto-columns:minmax(8.25rem,42vw)",".table-wrap{overflow-x:auto","table{min-width:35rem",".quiz-option{min-height:52px","env(safe-area-inset-bottom)"]) assert.ok(css.includes(sel),sel);
+});

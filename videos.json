@@ -2,7 +2,7 @@
   "schema": 1,
   "channelId": "UC2NG5EOpzBRFZLqI-48zQ7Q",
   "source": "YouTube official public Atom feed",
-  "lastSuccess": "2026-12-27T10:45:03.914464+00:00",
+  "lastSuccess": "2026-12-27T17:31:48.324513+00:00",
   "episodes": {
     "ES27-001": {
       "videoId": "VHjlaWjKJsI",
@@ -33,9 +33,19 @@
       "videoId": "ScxxMUbLjKg",
       "title": "SSLC 2027 Physics Ch 1: ശബ്ദതരംഗങ്ങൾ (Sound Waves) | SCERT Full Class & 2026 Model Q&A",
       "publishedAt": "2026-12-26T14:30:02+00:00"
+    },
+    "ES27-008": {
+      "videoId": "tFYZA7PmmW8",
+      "title": "SSLC 2027 Class 10 English Unit 1 — Trials and Triumphs — Full Lesson, Grammar & 2026 Exam Q&A",
+      "publishedAt": "2026-12-27T14:30:08+00:00"
     }
   },
   "unmatched": [
+    {
+      "videoId": "YO45ugTrxgg",
+      "title": "Trials & Triumphs in 3 Min | SSLC 2027 English Unit 1 #Shorts",
+      "reason": "No unique verified episode match"
+    },
     {
       "videoId": "Ivd6UL1rhpo",
       "title": "SSLC 2027 Physics Ch 1 | ശബ്ദതരംഗങ്ങൾ (Sound Waves) Quick Revision #Shorts",

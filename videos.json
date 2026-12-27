@@ -2,7 +2,7 @@
   "schema": 1,
   "channelId": "UC2NG5EOpzBRFZLqI-48zQ7Q",
   "source": "YouTube official public Atom feed",
-  "lastSuccess": "2026-12-26T19:07:22.606494+00:00",
+  "lastSuccess": "2026-12-27T10:45:03.914464+00:00",
   "episodes": {
     "ES27-001": {
       "videoId": "VHjlaWjKJsI",
@@ -70,6 +70,16 @@
       "videoId": "cBs5ECQ9RrI",
       "title": "SSLC 2027 Maths Ch 1 | സമാന്തരശ്രേണികൾ (Arithmetic Sequences) Quick Revision #Shorts",
       "reason": "No unique verified episode match"
+    },
+    {
+      "videoId": "PUezcR_lSK8",
+      "title": "ജീവന്റെ ജനിതകം (Genetics of Life) | SSLC 2027 Biology Ch 1 #Shorts",
+      "reason": "Conflicting public videos for ES27-007"
+    },
+    {
+      "videoId": "WBTnwjpO5Ss",
+      "title": "SSLC 2027 Biology Chapter 1 | ജീവന്റെ ജനിതകം (Genetics of Life) | Full Chapter + Exam Q&A",
+      "reason": "Conflicting public videos for ES27-007"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schema": 1,
   "channelId": "UC2NG5EOpzBRFZLqI-48zQ7Q",
   "source": "YouTube official public Atom feed",
-  "lastSuccess": "2026-12-28T12:33:36.181968+00:00",
+  "lastSuccess": "2026-12-28T21:43:27.742625+00:00",
   "episodes": {
     "ES27-001": {
       "videoId": "VHjlaWjKJsI",
@@ -43,14 +43,14 @@
       "videoId": "XqYrwJVpXe8",
       "title": "SSLC 2027 Hindi Unit 1 | खिड़की, ज़िंदगी का सफ़र, रैन बसेरे में... | Malayalam Explanation",
       "publishedAt": "2026-12-28T11:30:12+00:00"
+    },
+    "ES27-010": {
+      "videoId": "a4aHuAssiw4",
+      "title": "SSLC 2027 Malayalam AT Unit 1 - ഭാഷ പൂത്തും സംസ്കാരം തളിർത്തും - Full Class + SCERT Model 2026 Q&A",
+      "publishedAt": "2026-12-28T14:30:34+00:00"
     }
   },
   "unmatched": [
-    {
-      "videoId": "UGAA2k5fPM8",
-      "title": "SSLC 2027 Hindi Unit 1 - इकाई 1 Smart Revision #Shorts",
-      "reason": "No unique verified episode match"
-    },
     {
       "videoId": "pNgVovWffGU",
       "title": "SSLC 2027 Hindi Unit 1 — 2-Minute Smart Revision | #Shorts",
@@ -59,6 +59,11 @@
     {
       "videoId": "YO45ugTrxgg",
       "title": "Trials & Triumphs in 3 Min | SSLC 2027 English Unit 1 #Shorts",
+      "reason": "No unique verified episode match"
+    },
+    {
+      "videoId": "bx4hwC9JoJQ",
+      "title": "ഒരു സ്വർണ്ണഹംസത്തിന് രാജാവിന്റെ തെറ്റ് തിരുത്താൻ കഴിയുമോ? 🦢✨ #Shorts",
       "reason": "No unique verified episode match"
     },
     {
@@ -84,11 +89,6 @@
     {
       "videoId": "lBADhS1-_OA",
       "title": "SSLC 2027 Social Science I Ch 1 | മാനവികത (Humanism) Quick Revision #Shorts",
-      "reason": "No unique verified episode match"
-    },
-    {
-      "videoId": "dmWu_VaNO4Q",
-      "title": "SSLC 2027 ICT Ch 1 | ഡിസൈൻ ഫാക്ടറി (Design Factory) Inkscape Revision #Shorts",
       "reason": "No unique verified episode match"
     },
     {

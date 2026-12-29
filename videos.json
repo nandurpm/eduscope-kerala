@@ -2,7 +2,7 @@
   "schema": 1,
   "channelId": "UC2NG5EOpzBRFZLqI-48zQ7Q",
   "source": "YouTube official public Atom feed",
-  "lastSuccess": "2026-12-28T23:58:17.370755+00:00",
+  "lastSuccess": "2026-12-29T11:45:08.269136+00:00",
   "episodes": {
     "ES27-001": {
       "videoId": "VHjlaWjKJsI",
@@ -48,9 +48,19 @@
       "videoId": "a4aHuAssiw4",
       "title": "SSLC 2027 Malayalam AT Unit 1 - ഭാഷ പൂത്തും സംസ്കാരം തളിർത്തും - Full Class + SCERT Model 2026 Q&A",
       "publishedAt": "2026-12-28T14:30:34+00:00"
+    },
+    "ES27-011": {
+      "videoId": "ArCqgwgk8nE",
+      "title": "SSLC 2027 Malayalam BT Unit 1 | അരങ്ങും പൊരുളും (Full Unit Class + 2026 Exam Q&A)",
+      "publishedAt": "2026-12-29T11:30:29+00:00"
     }
   },
   "unmatched": [
+    {
+      "videoId": "3fUW2AMLiwA",
+      "title": "ഒരു ചിത്രം വരയ്ക്കാൻ പോലും അനുവാദം ചോദിക്കേണ്ടി വന്നാൽ...? 🎨✨ #Shorts",
+      "reason": "No unique verified episode match"
+    },
     {
       "videoId": "pNgVovWffGU",
       "title": "SSLC 2027 Hindi Unit 1 — 2-Minute Smart Revision | #Shorts",
@@ -79,16 +89,6 @@
     {
       "videoId": "3rraGkNPzOE",
       "title": "SSLC 2027 Chemistry Ch 1 | ഓർഗാനിക് സംയുക്തങ്ങളുടെ നാമകരണവും ഐസോമെറിസവും #Shorts",
-      "reason": "No unique verified episode match"
-    },
-    {
-      "videoId": "R63KSKkYT5w",
-      "title": "SSLC 2027 Social Science II Ch 1 | ദിനാന്തരീക്ഷസ്ഥിതിയും കാലാവസ്ഥയും #Shorts",
-      "reason": "No unique verified episode match"
-    },
-    {
-      "videoId": "lBADhS1-_OA",
-      "title": "SSLC 2027 Social Science I Ch 1 | മാനവികത (Humanism) Quick Revision #Shorts",
       "reason": "No unique verified episode match"
     },
     {

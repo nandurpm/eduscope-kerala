@@ -2,7 +2,7 @@
   "schema": 1,
   "channelId": "UC2NG5EOpzBRFZLqI-48zQ7Q",
   "source": "YouTube official public Atom feed",
-  "lastSuccess": "2026-12-29T11:45:08.269136+00:00",
+  "lastSuccess": "2026-12-29T19:15:09.398118+00:00",
   "episodes": {
     "ES27-001": {
       "videoId": "VHjlaWjKJsI",
@@ -87,9 +87,14 @@
       "reason": "No unique verified episode match"
     },
     {
-      "videoId": "3rraGkNPzOE",
-      "title": "SSLC 2027 Chemistry Ch 1 | ഓർഗാനിക് സംയുക്തങ്ങളുടെ നാമകരണവും ഐസോമെറിസവും #Shorts",
-      "reason": "No unique verified episode match"
+      "videoId": "voH1SLnBwKo",
+      "title": "SSLC 2027 Maths Chapter 2 | വൃത്തങ്ങളും കോണുകളും (Circles & Angles) | SCERT 2026 Q&A | EduScope",
+      "reason": "Conflicting public videos for ES27-012"
+    },
+    {
+      "videoId": "F_e_sDTOUNg",
+      "title": "വൃത്തങ്ങളും കോണുകളും — SSLC 2027 ഗണിതം അധ്യായം 2-ലെ 4 ഗോൾഡൻ നിയമങ്ങളും 2026 SCERT പരീക്ഷാ ചോ #Shorts",
+      "reason": "Conflicting public videos for ES27-012"
     },
     {
       "videoId": "PUezcR_lSK8",

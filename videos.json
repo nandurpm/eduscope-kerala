@@ -2,7 +2,7 @@
   "schema": 1,
   "channelId": "UC2NG5EOpzBRFZLqI-48zQ7Q",
   "source": "YouTube official public Atom feed",
-  "lastSuccess": "2026-12-30T11:21:38.882216+00:00",
+  "lastSuccess": "2026-12-30T18:45:54.133046+00:00",
   "episodes": {
     "ES27-001": {
       "videoId": "VHjlaWjKJsI",
@@ -53,9 +53,24 @@
       "videoId": "ArCqgwgk8nE",
       "title": "SSLC 2027 Malayalam BT Unit 1 | അരങ്ങും പൊരുളും (Full Unit Class + 2026 Exam Q&A)",
       "publishedAt": "2026-12-29T11:30:29+00:00"
+    },
+    "ES27-014": {
+      "videoId": "VzWiq_ueRl4",
+      "title": "SSLC 2027 Social Science I Ch 2 | സ്വാതന്ത്ര്യം സമത്വം സാഹോദര്യം | French Revolution Full Class",
+      "publishedAt": "2026-12-30T14:30:14+00:00"
+    },
+    "ES27-013": {
+      "videoId": "V3Zjw1XU77Q",
+      "title": "പത്രത്താളൊരുക്കാം (Newspaper Page) | SSLC 2027 Class 10 ICT Ch 2 | Scribus",
+      "publishedAt": "2026-12-30T11:30:26+00:00"
     }
   },
   "unmatched": [
+    {
+      "videoId": "JU0FxcdvNvI",
+      "title": "SSLC 2027 Social Science I • Ch 2: സ്വാതന്ത്ര്യം സമത്വം സാഹോദര്യം — 2.5 മിനിറ്റ് സ്മാർട്ട് റ #Shorts",
+      "reason": "No unique verified episode match"
+    },
     {
       "videoId": "ZRX1sHbThhE",
       "title": "പത്രവും മാഗസിനും ഒരുക്കാൻ LibreOffice Writer പോരാ, Scribus തന്നെ വേണ്ടത് എന്തുകൊണ്ട്? 📰💻 #Shorts",
@@ -74,16 +89,6 @@
     {
       "videoId": "YO45ugTrxgg",
       "title": "Trials & Triumphs in 3 Min | SSLC 2027 English Unit 1 #Shorts",
-      "reason": "No unique verified episode match"
-    },
-    {
-      "videoId": "bx4hwC9JoJQ",
-      "title": "ഒരു സ്വർണ്ണഹംസത്തിന് രാജാവിന്റെ തെറ്റ് തിരുത്താൻ കഴിയുമോ? 🦢✨ #Shorts",
-      "reason": "No unique verified episode match"
-    },
-    {
-      "videoId": "Ivd6UL1rhpo",
-      "title": "SSLC 2027 Physics Ch 1 | ശബ്ദതരംഗങ്ങൾ (Sound Waves) Quick Revision #Shorts",
       "reason": "No unique verified episode match"
     },
     {

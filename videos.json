@@ -2,7 +2,7 @@
   "schema": 1,
   "channelId": "UC2NG5EOpzBRFZLqI-48zQ7Q",
   "source": "YouTube official public Atom feed",
-  "lastSuccess": "2026-12-30T20:55:05.402384+00:00",
+  "lastSuccess": "2026-12-31T11:40:08.160391+00:00",
   "episodes": {
     "ES27-001": {
       "videoId": "VHjlaWjKJsI",
@@ -92,6 +92,16 @@
       "reason": "No unique verified episode match"
     },
     {
+      "videoId": "HNoGW6eKvMg",
+      "title": "SSLC Social Science II Ch 2 | കാലാവസ്ഥാമേഖലകളും കാലാവസ്ഥാമാറ്റവും | Full Chapter + Model Q&A",
+      "reason": "Conflicting public videos for ES27-015"
+    },
+    {
+      "videoId": "PDZKfJK2usw",
+      "title": "കാലാവസ്ഥാമേഖലകളും കാലാവസ്ഥാമാറ്റവും — 3 മിനിറ്റിൽ SSLC ഉറപ്പിക്കാം! 🌍❄️☀️ #Shorts",
+      "reason": "Conflicting public videos for ES27-015"
+    },
+    {
       "videoId": "voH1SLnBwKo",
       "title": "SSLC 2027 Maths Chapter 2 | വൃത്തങ്ങളും കോണുകളും (Circles & Angles) | SCERT 2026 Q&A | EduScope",
       "reason": "Conflicting public videos for ES27-012"
@@ -100,16 +110,6 @@
       "videoId": "F_e_sDTOUNg",
       "title": "വൃത്തങ്ങളും കോണുകളും — SSLC 2027 ഗണിതം അധ്യായം 2-ലെ 4 ഗോൾഡൻ നിയമങ്ങളും 2026 SCERT പരീക്ഷാ ചോ #Shorts",
       "reason": "Conflicting public videos for ES27-012"
-    },
-    {
-      "videoId": "PUezcR_lSK8",
-      "title": "ജീവന്റെ ജനിതകം (Genetics of Life) | SSLC 2027 Biology Ch 1 #Shorts",
-      "reason": "Conflicting public videos for ES27-007"
-    },
-    {
-      "videoId": "WBTnwjpO5Ss",
-      "title": "SSLC 2027 Biology Chapter 1 | ജീവന്റെ ജനിതകം (Genetics of Life) | Full Chapter + Exam Q&A",
-      "reason": "Conflicting public videos for ES27-007"
     }
   ]
 }

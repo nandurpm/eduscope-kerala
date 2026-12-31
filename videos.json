@@ -2,7 +2,7 @@
   "schema": 1,
   "channelId": "UC2NG5EOpzBRFZLqI-48zQ7Q",
   "source": "YouTube official public Atom feed",
-  "lastSuccess": "2026-12-31T11:40:08.160391+00:00",
+  "lastSuccess": "2026-12-31T19:05:18.583856+00:00",
   "episodes": {
     "ES27-001": {
       "videoId": "VHjlaWjKJsI",
@@ -63,9 +63,19 @@
       "videoId": "V3Zjw1XU77Q",
       "title": "പത്രത്താളൊരുക്കാം (Newspaper Page) | SSLC 2027 Class 10 ICT Ch 2 | Scribus",
       "publishedAt": "2026-12-30T11:30:26+00:00"
+    },
+    "ES27-016": {
+      "videoId": "vt36VNU9nJI",
+      "title": "സമാന്തരശ്രേണിയും ബീജഗണിതവും | Class 10 Maths Ch 3 | SSLC 2027 | ES27-016",
+      "publishedAt": "2026-12-31T14:30:19+00:00"
     }
   },
   "unmatched": [
+    {
+      "videoId": "0tRK66oF4zo",
+      "title": "1 + 2 + 3 + ... + 100 = 5050 എന്ന് വെറും 3 സെക്കൻഡിൽ! #Shorts",
+      "reason": "No unique verified episode match"
+    },
     {
       "videoId": "JU0FxcdvNvI",
       "title": "SSLC 2027 Social Science I • Ch 2: സ്വാതന്ത്ര്യം സമത്വം സാഹോദര്യം — 2.5 മിനിറ്റ് സ്മാർട്ട് റ #Shorts",
@@ -84,11 +94,6 @@
     {
       "videoId": "pNgVovWffGU",
       "title": "SSLC 2027 Hindi Unit 1 — 2-Minute Smart Revision | #Shorts",
-      "reason": "No unique verified episode match"
-    },
-    {
-      "videoId": "YO45ugTrxgg",
-      "title": "Trials & Triumphs in 3 Min | SSLC 2027 English Unit 1 #Shorts",
       "reason": "No unique verified episode match"
     },
     {

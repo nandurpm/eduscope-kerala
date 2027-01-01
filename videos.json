@@ -2,7 +2,7 @@
   "schema": 1,
   "channelId": "UC2NG5EOpzBRFZLqI-48zQ7Q",
   "source": "YouTube official public Atom feed",
-  "lastSuccess": "2027-01-01T11:53:55.424473+00:00",
+  "lastSuccess": "2027-01-01T19:05:48.593333+00:00",
   "episodes": {
     "ES27-001": {
       "videoId": "VHjlaWjKJsI",
@@ -73,9 +73,19 @@
       "videoId": "goRYl5JZpfQ",
       "title": "SSLC ICT Chapter 3 കമ്പ്യൂട്ടർഭാഷ | Python Basics, Loops & KITE Q&A | EduScope Kerala",
       "publishedAt": "2027-01-01T11:30:28+00:00"
+    },
+    "ES27-018": {
+      "videoId": "qmXlQaDZ1Rk",
+      "title": "SSLC Chemistry Ch 2 | ഓർഗാനിക് സംയുക്തങ്ങളുടെ രാസപ്രവർത്തനങ്ങൾ | EduScope Kerala",
+      "publishedAt": "2027-01-01T14:30:06+00:00"
     }
   },
   "unmatched": [
+    {
+      "videoId": "6pMGPo2Qaio",
+      "title": "SSLC 2027 Chemistry Ch 2 — ഓർഗാനിക് സംയുക്തങ്ങളുടെ രാസപ്രവർത്തനങ്ങൾ വെറും 3 മിനിറ്റിൽ! #Shorts",
+      "reason": "No unique verified episode match"
+    },
     {
       "videoId": "fKZiZ88PMC4",
       "title": "SSLC ICT Ch 3 കമ്പ്യൂട്ടർഭാഷ — പരീക്ഷയിലെ 3 Python കെണികൾ! | EduScope Kerala #Shorts",
@@ -94,11 +104,6 @@
     {
       "videoId": "ZRX1sHbThhE",
       "title": "പത്രവും മാഗസിനും ഒരുക്കാൻ LibreOffice Writer പോരാ, Scribus തന്നെ വേണ്ടത് എന്തുകൊണ്ട്? 📰💻 #Shorts",
-      "reason": "No unique verified episode match"
-    },
-    {
-      "videoId": "3fUW2AMLiwA",
-      "title": "ഒരു ചിത്രം വരയ്ക്കാൻ പോലും അനുവാദം ചോദിക്കേണ്ടി വന്നാൽ...? 🎨✨ #Shorts",
       "reason": "No unique verified episode match"
     },
     {
